@@ -6,5 +6,9 @@
   {
     "publisherId": 2,
     "name": "HarperCollins"
+  },
+  {
+    "publisherId": 3,
+    "name": "Unwin Hyman"
   }
 ]

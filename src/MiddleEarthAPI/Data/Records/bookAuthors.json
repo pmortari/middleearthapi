@@ -76,5 +76,203 @@
     "authorId": 2,
     "roleId": 3,
     "bookId": 9
+  },
+  {
+    "bookAuthorId": 14,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 10
+  },
+  {
+    "bookAuthorId": 15,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 11
+  },
+  {
+    "bookAuthorId": 16,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 11
+  },
+  {
+    "bookAuthorId": 17,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 12
+  },
+  {
+    "bookAuthorId": 18,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 12
+  },
+  {
+    "bookAuthorId": 19,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 13
+  },
+  {
+    "bookAuthorId": 20,
+    "authorId": 4,
+    "roleId": 2,
+    "bookId": 13
+  },
+  {
+    "bookAuthorId": 21,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 14
+  },
+  {
+    "bookAuthorId": 22,
+    "authorId": 5,
+    "roleId": 2,
+    "bookId": 14
+  },
+  {
+    "bookAuthorId": 23,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 15
+  },
+  {
+    "bookAuthorId": 24,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 15
+  },
+  {
+    "bookAuthorId": 25,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 16
+  },
+  {
+    "bookAuthorId": 26,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 16
+  },
+  {
+    "bookAuthorId": 27,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 17
+  },
+  {
+    "bookAuthorId": 28,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 17
+  },
+  {
+    "bookAuthorId": 29,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 18
+  },
+  {
+    "bookAuthorId": 30,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 18
+  },
+  {
+    "bookAuthorId": 31,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 19
+  },
+  {
+    "bookAuthorId": 32,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 19
+  },
+  {
+    "bookAuthorId": 33,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 20
+  },
+  {
+    "bookAuthorId": 34,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 20
+  },
+  {
+    "bookAuthorId": 35,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 21
+  },
+  {
+    "bookAuthorId": 36,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 21
+  },
+  {
+    "bookAuthorId": 37,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 22
+  },
+  {
+    "bookAuthorId": 38,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 22
+  },
+  {
+    "bookAuthorId": 39,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 23
+  },
+  {
+    "bookAuthorId": 40,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 23
+  },
+  {
+    "bookAuthorId": 41,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 24
+  },
+  {
+    "bookAuthorId": 42,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 24
+  },
+  {
+    "bookAuthorId": 43,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 25
+  },
+  {
+    "bookAuthorId": 44,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 25
+  },
+  {
+    "bookAuthorId": 45,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 26
+  },
+  {
+    "bookAuthorId": 46,
+    "authorId": 2,
+    "roleId": 2,
+    "bookId": 26
   }
 ]

@@ -90,5 +90,97 @@ namespace MiddleEarthAPI.UnitTest.Controllers
             var book = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
             Assert.AreEqual("The Hobbit", book.GetProperty("name").GetString());
         }
+
+        [TestMethod]
+        public async Task HistoryOfMiddleEarthExposesAllTwelveVolumes()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var books = await client.GetFromJsonAsync<JsonElement[]>("/Book");
+            Assert.IsNotNull(books);
+            const string seriesName = "The History of Middle-earth";
+            var volumes = books.Where(book => book.TryGetProperty("series", out var series) && series.GetString() == seriesName).ToArray();
+
+            CollectionAssert.AreEqual(
+                Enumerable.Range(1, 12).ToArray(),
+                volumes.Select(book => book.GetProperty("volumeNumber").GetInt32()).ToArray());
+            Assert.AreEqual("The Book of Lost Tales, Part I", volumes[0].GetProperty("name").GetString());
+            Assert.AreEqual("The Peoples of Middle-earth", volumes[^1].GetProperty("name").GetString());
+
+            foreach (var volume in volumes)
+            {
+                var bookId = volume.GetProperty("bookId").GetInt32();
+                var detail = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
+                Assert.AreEqual(seriesName, detail.GetProperty("series").GetString());
+                Assert.AreEqual(volume.GetProperty("volumeNumber").GetInt32(), detail.GetProperty("volumeNumber").GetInt32());
+                Assert.AreEqual("First UK edition", detail.GetProperty("edition").GetString());
+                Assert.IsTrue(Uri.TryCreate(detail.GetProperty("sourceUrl").GetString(), UriKind.Absolute, out _));
+                var contributors = detail.GetProperty("authors").EnumerateArray()
+                    .Select(author => (author.GetProperty("name").GetString(), author.GetProperty("role").GetString()))
+                    .ToArray();
+                CollectionAssert.AreEqual(
+                    new[] { ("John Ronald Reuel (J.R.R.) Tolkien", "Writer"), ("Christopher John Reuel Tolkien", "Editor") },
+                    contributors);
+            }
+        }
+
+        [DataTestMethod]
+        [DataRow(10, "The Adventures of Tom Bombadil", null)]
+        [DataRow(11, "Beren and Lúthien", "Christopher John Reuel Tolkien")]
+        [DataRow(12, "The Fall of Gondolin", "Christopher John Reuel Tolkien")]
+        [DataRow(13, "The Nature of Middle-earth", "Carl F. Hostetter")]
+        [DataRow(14, "The Fall of Númenor", "Brian Sibley")]
+        public async Task ExpandedBooksExposeSourcesAndEditorCredits(int bookId, string title, string? editor)
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var book = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
+            Assert.AreEqual(title, book.GetProperty("name").GetString());
+            Assert.IsTrue(Uri.TryCreate(book.GetProperty("sourceUrl").GetString(), UriKind.Absolute, out _));
+            var editors = book.GetProperty("authors").EnumerateArray()
+                .Where(author => author.GetProperty("role").GetString() == "Editor")
+                .Select(author => author.GetProperty("name").GetString())
+                .ToArray();
+            CollectionAssert.AreEqual(editor is null ? Array.Empty<string>() : new[] { editor }, editors);
+        }
+
+        [DataTestMethod]
+        [DataRow(7, "The Hobbit", 1977, "Arthur Rankin Jr. and Jules Bass", 3)]
+        [DataRow(8, "The Lord of the Rings", 1978, "Ralph Bakshi", 4)]
+        [DataRow(9, "The Return of the King", 1980, "Arthur Rankin Jr. and Jules Bass", 6)]
+        [DataRow(10, "The Lord of the Rings: The War of the Rohirrim", 2024, "Kenji Kamiyama", 6)]
+        public async Task ExpandedFilmsExposeCreditsAndSources(int filmId, string title, int year, string director, int sourceBookId)
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var films = await client.GetFromJsonAsync<JsonElement[]>("/Film");
+            Assert.IsNotNull(films);
+            Assert.AreEqual(title, films.Single(film => film.GetProperty("filmId").GetInt32() == filmId).GetProperty("name").GetString());
+
+            var detail = await client.GetFromJsonAsync<JsonElement>($"/Film/{filmId}");
+            Assert.AreEqual(title, detail.GetProperty("name").GetString());
+            Assert.AreEqual(year, detail.GetProperty("releaseYear").GetInt32());
+            Assert.AreEqual(director, detail.GetProperty("director").GetString());
+            Assert.AreEqual(sourceBookId, detail.GetProperty("sourceBookId").GetInt32());
+            Assert.IsTrue(Uri.TryCreate(detail.GetProperty("sourceUrl").GetString(), UriKind.Absolute, out _));
+        }
+
+        [TestMethod]
+        public async Task FilmSourcesCanIdentifyAnotherVolumeOrAnAppendix()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var bakshi = await client.GetFromJsonAsync<JsonElement>("/Film/8");
+            var additionalId = bakshi.GetProperty("additionalSourceBookIds").EnumerateArray().Single().GetInt32();
+            var twoTowers = await client.GetFromJsonAsync<JsonElement>($"/Book/{additionalId}");
+            Assert.AreEqual("The Two Towers", twoTowers.GetProperty("name").GetString());
+
+            var rohirrim = await client.GetFromJsonAsync<JsonElement>("/Film/10");
+            Assert.AreEqual("Appendix A: The House of Eorl", rohirrim.GetProperty("sourceSection").GetString());
+        }
     }
 }

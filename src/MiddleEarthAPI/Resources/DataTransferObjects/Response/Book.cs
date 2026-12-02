@@ -11,5 +11,9 @@ namespace MiddleEarthAPI.Resources.DataTransferObjects.Response
         public DateTime OriginalReleaseDate { get; set; }
 
         public int Pages { get; set; }
+
+        public string Series { get; set; }
+
+        public int? VolumeNumber { get; set; }
     }
 }

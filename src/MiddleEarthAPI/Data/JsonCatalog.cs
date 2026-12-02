@@ -58,6 +58,19 @@ namespace MiddleEarthAPI.Data
             foreach (var film in films.Values)
             {
                 Resolve(books, film.SourceBookId, FilmsFile, film.FilmId, nameof(film.SourceBookId));
+                if (film.AdditionalSourceBookIds is { } additionalIds)
+                {
+                    var sourceIds = new HashSet<int> { film.SourceBookId };
+                    foreach (var id in additionalIds)
+                    {
+                        Resolve(books, id, FilmsFile, film.FilmId, nameof(film.AdditionalSourceBookIds));
+                        if (!sourceIds.Add(id))
+                        {
+                            throw new InvalidDataException(
+                                $"{FilmsFile}, record ID {film.FilmId}: {nameof(film.AdditionalSourceBookIds)} repeats source book ID {id}.");
+                        }
+                    }
+                }
             }
 
             var contributions = bookAuthors.Values.OrderBy(link => link.BookAuthorId).ToLookup(
@@ -90,7 +103,9 @@ namespace MiddleEarthAPI.Data
                 BookId = book.BookId,
                 Name = book.Name,
                 OriginalReleaseDate = book.OriginalReleaseDate,
-                Pages = book.Pages
+                Pages = book.Pages,
+                Series = book.Series,
+                VolumeNumber = book.VolumeNumber
             }).ToArray();
 
         public DetailedBook? GetBookById(int id)
@@ -106,6 +121,8 @@ namespace MiddleEarthAPI.Data
                 Name = book.Name,
                 OriginalReleaseDate = book.OriginalReleaseDate,
                 Pages = book.Pages,
+                Series = book.Series,
+                VolumeNumber = book.VolumeNumber,
                 Publisher = _publishers[book.PublisherId].Name,
                 Edition = book.Edition,
                 SourceUrl = book.SourceUrl,
@@ -174,7 +191,7 @@ namespace MiddleEarthAPI.Data
 
         private sealed record BookRecord(
             int BookId, string Name, DateTime OriginalReleaseDate, int Pages, int PublisherId,
-            string? Edition = null, string? SourceUrl = null);
+            string? Edition = null, string? SourceUrl = null, string? Series = null, int? VolumeNumber = null);
 
         private sealed record PublisherRecord(int PublisherId, string Name);
         private sealed record RoleRecord(int RoleId, string AuthorRole);

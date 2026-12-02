@@ -46,5 +46,41 @@
     "director": "Peter Jackson",
     "sourceBookId": 3,
     "sourceUrl": "https://www.nzfilm.co.nz/films/the-hobbit-trilogy"
+  },
+  {
+    "filmId": 7,
+    "name": "The Hobbit",
+    "releaseYear": 1977,
+    "director": "Arthur Rankin Jr. and Jules Bass",
+    "sourceBookId": 3,
+    "sourceUrl": "https://www.bfi.org.uk/lists/10-great-animated-fantasy-films"
+  },
+  {
+    "filmId": 8,
+    "name": "The Lord of the Rings",
+    "releaseYear": 1978,
+    "director": "Ralph Bakshi",
+    "sourceBookId": 4,
+    "sourceUrl": "https://catalog.afi.com/Film/56603-THE-LORD-OF-THE-RINGS",
+    "additionalSourceBookIds": [
+      5
+    ]
+  },
+  {
+    "filmId": 9,
+    "name": "The Return of the King",
+    "releaseYear": 1980,
+    "director": "Arthur Rankin Jr. and Jules Bass",
+    "sourceBookId": 6,
+    "sourceUrl": "https://www.paleycenter.org/collection/item?item=T80%3A0325"
+  },
+  {
+    "filmId": 10,
+    "name": "The Lord of the Rings: The War of the Rohirrim",
+    "releaseYear": 2024,
+    "director": "Kenji Kamiyama",
+    "sourceBookId": 6,
+    "sourceUrl": "https://press.wbd.com/ca/media-release/hbo-max/lord-rings-war-rohirrim-begins-streaming-exclusively-max-february-28",
+    "sourceSection": "Appendix A: The House of Eorl"
   }
 ]

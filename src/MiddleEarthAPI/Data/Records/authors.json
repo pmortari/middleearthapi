@@ -22,5 +22,17 @@
     "deathDate": "2005-01-04",
     "biography": "English biographer and broadcaster who wrote a biography of J.R.R. Tolkien and edited a selection of Tolkien's letters with help from Christopher Tolkien.",
     "sourceUrl": "https://www.theguardian.com/news/2005/jan/05/guardianobituaries.booksobituaries"
+  },
+  {
+    "authorId": 4,
+    "name": "Carl F. Hostetter",
+    "biography": "Tolkien scholar who edited the collection of Tolkien's writings published as The Nature of Middle-earth.",
+    "sourceUrl": "https://www.harperreach.com/products/the-nature-of-middle-earth-j-r-r-tolkien-9780008387921/"
+  },
+  {
+    "authorId": 5,
+    "name": "Brian Sibley",
+    "biography": "Writer and broadcaster who edited The Fall of Númenor, a collection of Tolkien's writings about the Second Age.",
+    "sourceUrl": "https://www.harperreach.com/products/the-fall-of-numenor-and-other-tales-from-the-second-age-of-middle-earth-jrr-tolkien-9780008537838/"
   }
 ]

@@ -13,6 +13,10 @@ namespace MiddleEarthAPI.Resources.DataTransferObjects.Response
 
         public int Pages { get; set; }
 
+        public string Series { get; set; }
+
+        public int? VolumeNumber { get; set; }
+
         public string Publisher { get; set; }
 
         public string Edition { get; set; }

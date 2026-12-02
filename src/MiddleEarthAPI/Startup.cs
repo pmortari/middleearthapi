@@ -72,8 +72,8 @@ namespace MiddleEarthAPI
                     },
                     License = new OpenApiLicense
                     {
-                        Name = "Use under Apache License 2.0",
-                        Url = new Uri("http://www.apache.org/licenses/", UriKind.Absolute)
+                        Name = "GNU General Public License v3.0",
+                        Url = new Uri("https://www.gnu.org/licenses/gpl-3.0.html", UriKind.Absolute)
                     }
                 });
 

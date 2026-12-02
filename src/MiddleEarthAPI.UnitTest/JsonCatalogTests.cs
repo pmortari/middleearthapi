@@ -14,6 +14,8 @@ namespace MiddleEarthAPI.UnitTest
         [DataRow("bookAuthors.json", "[{\"bookAuthorId\":1,\"bookId\":1,\"authorId\":999,\"roleId\":1}]", "bookAuthors.json, record ID 1", "AuthorId references unknown ID 999")]
         [DataRow("roles.json", "[{", "roles.json", "LineNumber")]
         [DataRow("films.json", "[{\"filmId\":1,\"name\":\"Film\",\"releaseYear\":2001,\"director\":\"Director\",\"sourceBookId\":999,\"sourceUrl\":\"https://example.com\"}]", "films.json, record ID 1", "SourceBookId references unknown ID 999")]
+        [DataRow("films.json", "[{\"filmId\":1,\"name\":\"Film\",\"releaseYear\":2001,\"director\":\"Director\",\"sourceBookId\":4,\"sourceUrl\":\"https://example.com\",\"additionalSourceBookIds\":[999]}]", "films.json, record ID 1", "AdditionalSourceBookIds references unknown ID 999")]
+        [DataRow("films.json", "[{\"filmId\":1,\"name\":\"Film\",\"releaseYear\":2001,\"director\":\"Director\",\"sourceBookId\":4,\"sourceUrl\":\"https://example.com\",\"additionalSourceBookIds\":[4]}]", "films.json, record ID 1", "AdditionalSourceBookIds repeats source book ID 4")]
         public void InvalidCatalogReportsTheFileAndField(string file, string? json, string expectedFile, string expectedDetail)
         {
             var directory = Directory.CreateTempSubdirectory();

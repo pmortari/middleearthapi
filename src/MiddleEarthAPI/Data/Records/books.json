@@ -70,5 +70,182 @@
     "publisherId": 1,
     "edition": "First UK edition",
     "sourceUrl": "https://forodrim.org/bibliography/tbchron.html"
+  },
+  {
+    "bookId": 10,
+    "name": "The Adventures of Tom Bombadil",
+    "originalReleaseDate": "1962-11-22",
+    "pages": 64,
+    "publisherId": 1,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html"
+  },
+  {
+    "bookId": 11,
+    "name": "Beren and Lúthien",
+    "originalReleaseDate": "2017-06-01",
+    "pages": 288,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://www.harperreach.com/products/beren-and-luthien-j-r-r-tolkien-9780008214197/"
+  },
+  {
+    "bookId": 12,
+    "name": "The Fall of Gondolin",
+    "originalReleaseDate": "2018-08-30",
+    "pages": 304,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://www.harperreach.com/products/the-fall-of-gondolin-j-r-r-tolkien-9780008302757/"
+  },
+  {
+    "bookId": 13,
+    "name": "The Nature of Middle-earth",
+    "originalReleaseDate": "2021-09-02",
+    "pages": 464,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://www.harperreach.com/products/the-nature-of-middle-earth-j-r-r-tolkien-9780008387921/"
+  },
+  {
+    "bookId": 14,
+    "name": "The Fall of Númenor",
+    "originalReleaseDate": "2022-11-10",
+    "pages": 352,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://www.harperreach.com/products/the-fall-of-numenor-and-other-tales-from-the-second-age-of-middle-earth-jrr-tolkien-9780008537838/"
+  },
+  {
+    "bookId": 15,
+    "name": "The Book of Lost Tales, Part I",
+    "originalReleaseDate": "1983-10-27",
+    "pages": 297,
+    "publisherId": 1,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 1
+  },
+  {
+    "bookId": 16,
+    "name": "The Book of Lost Tales, Part II",
+    "originalReleaseDate": "1984-08-16",
+    "pages": 385,
+    "publisherId": 1,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 2
+  },
+  {
+    "bookId": 17,
+    "name": "The Lays of Beleriand",
+    "originalReleaseDate": "1985-08-22",
+    "pages": 393,
+    "publisherId": 1,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 3
+  },
+  {
+    "bookId": 18,
+    "name": "The Shaping of Middle-earth",
+    "originalReleaseDate": "1986-08-21",
+    "pages": 380,
+    "publisherId": 1,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 4
+  },
+  {
+    "bookId": 19,
+    "name": "The Lost Road and Other Writings",
+    "originalReleaseDate": "1987-08-27",
+    "pages": 455,
+    "publisherId": 3,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 5
+  },
+  {
+    "bookId": 20,
+    "name": "The Return of the Shadow",
+    "originalReleaseDate": "1988-08-25",
+    "pages": 497,
+    "publisherId": 3,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 6
+  },
+  {
+    "bookId": 21,
+    "name": "The Treason of Isengard",
+    "originalReleaseDate": "1989-09-07",
+    "pages": 504,
+    "publisherId": 3,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 7
+  },
+  {
+    "bookId": 22,
+    "name": "The War of the Ring",
+    "originalReleaseDate": "1990-08-23",
+    "pages": 476,
+    "publisherId": 3,
+    "edition": "First UK edition",
+    "sourceUrl": "https://books.digitaltolkien.com/work/war-of-the-ring/",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 8
+  },
+  {
+    "bookId": 23,
+    "name": "Sauron Defeated",
+    "originalReleaseDate": "1992-01-06",
+    "pages": 482,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 9
+  },
+  {
+    "bookId": 24,
+    "name": "Morgoth's Ring",
+    "originalReleaseDate": "1993-09-23",
+    "pages": 471,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://forodrim.org/bibliography/tbchron.html",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 10
+  },
+  {
+    "bookId": 25,
+    "name": "The War of the Jewels",
+    "originalReleaseDate": "1994-10-20",
+    "pages": 470,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://books.digitaltolkien.com/work/war-of-the-jewels/",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 11
+  },
+  {
+    "bookId": 26,
+    "name": "The Peoples of Middle-earth",
+    "originalReleaseDate": "1996-09-02",
+    "pages": 482,
+    "publisherId": 2,
+    "edition": "First UK edition",
+    "sourceUrl": "https://books.digitaltolkien.com/work/peoples-of-middle-earth/",
+    "series": "The History of Middle-earth",
+    "volumeNumber": 12
   }
 ]
