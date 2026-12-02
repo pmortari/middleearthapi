@@ -1,10 +1,10 @@
 # Middle Earth API
 
-The purpose of this project is, primarily, to provide information from the Middle Earth: a universe I learned to love and admire. All of this, as an API. 
+The main purpose of this project is to make information about Middle-earth available through an API. It’s a world I’ve grown to love and admire.
 
-Besides that, to me, it's a way to demonstrate how to handle a few approaches to people that I interact in a daily basis, as well as a sandbox that goes beyond the classical... sandbox. My idea in here, specially when I mention that this project, at the end of the day, is a sandbox, is to make it clear that I won't go crazy in best practices, best solutions for an specific scenario, etc., this is something that I am going to work at my own pace and when the right situations come up, which may be soon or may be in the future. 
+It’s also a place for me to share different ways of solving problems with the people I work with every day. And it’s a sandbox, in a slightly broader sense. I want room to experiment and work at my own pace. I’m not aiming for the perfect solution to every problem up front. I’ll revisit those decisions when the time feels right, whether that’s soon or much later.
 
-This project is not complete by now, but I plan to include more and more scenarios from time to time. By doing that, eventually I'll refactor a bunch of the code that was in place, so I really consider this as a work in progress which is not fully defined yet (specially regarding its architecture) how is going to end, but definetely is going to be an unexpected party.
+This project is still a work in progress. I plan to add more use cases over time and refactor parts of the code as I go. I’m still figuring out where it’ll end up, especially when it comes to the architecture. One thing’s for sure, though: it’s going to be an unexpected party.
 
 ## Prerequisites
 
@@ -12,7 +12,7 @@ This project is not complete by now, but I plan to include more and more scenari
 
 ## What is included
 
-A read-only catalog of authors, books, publishers, and films. The API loads the versioned JSON files once at startup and serves requests from memory. It runs without a database or an external data service.
+A read-only catalog of authors, books, publishers, films, characters, places, and events. The API loads the versioned JSON files once at startup and serves requests from memory. It runs without a database or an external data service.
 
 | Lists | Details |
 | --- | --- |
@@ -20,8 +20,19 @@ A read-only catalog of authors, books, publishers, and films. The API loads the 
 | `GET /Book` | `GET /Book/{id}` |
 | `GET /Publisher` | `GET /Publisher/{id}` |
 | `GET /Film` | `GET /Film/{id}` |
+| `GET /Character` | `GET /Character/{id}` |
+| `GET /Place` | `GET /Place/{id}` |
+| `GET /Event` | `GET /Event/{id}` |
 
 Detail endpoints return `404` for unknown IDs. Author details include biographical information where available. Book details include the publisher, edition, reference, and contributor credits. All twelve volumes of *The History of Middle-earth* have `series` and `volumeNumber` fields in the list and detail responses. Film records include the director, original release year, filmographic reference, and a `sourceBookId` that can be followed with `GET /Book/{id}`.
+
+Start with `GET /Event/1` to explore Wulf's invasion of Rohan. Follow its `characterIds` to Helm Hammerhand, Wulf, and Fréaláf, and its `placeId` to Rohan. The event cites Appendix A of *The Return of the King* through `source.bookId` and `source.section`. Its `filmIds` link points to *The War of the Rohirrim*.
+
+The catalog also covers the Fall of Gondolin (`/Event/3`), the Downfall of Númenor (`/Event/4`), the Battle of Five Armies (`/Event/6`), and the destruction of the One Ring (`/Event/7`). Each record provides a supporting reference in `source.url`. An empty `filmIds` array means there is no film linked to that record in the catalog.
+
+For *The Lord of the Rings*, explore the nine members of the Fellowship through their departure from Rivendell (`/Event/9`), the defence of the Hornburg (`/Event/12`), or the Battle of the Pelennor Fields (`/Event/16`). Literary citations and film links can point to different installments. Shelob's attack (`/Event/15`) cites *The Two Towers* and links to Peter Jackson's *The Return of the King*.
+
+Further episodes include the meeting with Strider in Bree (`/Event/20`), the passage through the Dead Marshes (`/Event/26`), and the siege of Minas Tirith (`/Event/30`). Event descriptions and participants follow the cited text. At the Ford of Bruinen (`/Event/22`), that means Glorfindel, while the linked film gives Arwen the role. Tom Bombadil's rescue in the Old Forest (`/Event/19`) and the Scouring of the Shire (`/Event/34`) have literary citations and empty `filmIds` arrays.
 
 ## How to use
 
@@ -46,6 +57,8 @@ Keep the contents of the published directory together. The application finds `Da
 Edit the files in [Data/Records](src/MiddleEarthAPI/Data/Records) and run the tests. Use a new positive integer ID for each record and keep existing IDs stable. In `bookAuthors.json`, reference the book, author, and role IDs from their respective files. Each book must reference an existing publisher. The application reports malformed records, duplicate IDs, and missing references at startup. Restart the API to load changes.
 
 Use `YYYY-MM-DD` for life dates and first publication dates. Publisher and page count describe the edition selected for each book. Keep source URLs in the corresponding JSON records. For a film, `sourceBookId` identifies the principal corresponding book. Use `additionalSourceBookIds` for other volumes drawn on by the film and `sourceSection` for a specific part of the principal book.
+
+For characters, places, and events, use `source` for the literary citation and `filmIds` for related adaptations. Use `placeId` for an associated place and `characterIds` for the catalogued participants in an event. Event years are relative to the named `age`. Omit years that the source cannot establish.
 
 *Unfinished Tales* uses the [Open British National Bibliography](https://obnb.uk/p10022495-unfinished-tales-of-numenor-and-middle-earth) for the first UK edition's pagination and the [Tolkien Books Database](https://books.digitaltolkien.com/first-published/) for the original publication day.
 

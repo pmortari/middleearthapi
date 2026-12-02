@@ -15,7 +15,10 @@ namespace MiddleEarthAPI.UnitTest.Controllers
         [DataTestMethod]
         [DataRow("Author", "authorId")]
         [DataRow("Book", "bookId")]
+        [DataRow("Character", "characterId")]
+        [DataRow("Event", "eventId")]
         [DataRow("Film", "filmId")]
+        [DataRow("Place", "placeId")]
         [DataRow("Publisher", "publisherId")]
         public async Task CatalogRoutesReturnListDetailAndNotFound(string resource, string idField)
         {
@@ -181,6 +184,160 @@ namespace MiddleEarthAPI.UnitTest.Controllers
 
             var rohirrim = await client.GetFromJsonAsync<JsonElement>("/Film/10");
             Assert.AreEqual("Appendix A: The House of Eorl", rohirrim.GetProperty("sourceSection").GetString());
+        }
+
+        [TestMethod]
+        public async Task RohanConflictLinksParticipantsAndPlaceToTheBookAndFilm()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var conflict = await client.GetFromJsonAsync<JsonElement>("/Event/1");
+            Assert.AreEqual("Wulf's invasion of Rohan", conflict.GetProperty("name").GetString());
+            Assert.AreEqual("Third Age", conflict.GetProperty("age").GetString());
+            Assert.AreEqual(2758, conflict.GetProperty("startYear").GetInt32());
+            Assert.AreEqual(2759, conflict.GetProperty("endYear").GetInt32());
+
+            var placeId = conflict.GetProperty("placeId").GetInt32();
+            var place = await client.GetFromJsonAsync<JsonElement>($"/Place/{placeId}");
+            Assert.AreEqual("Rohan", place.GetProperty("name").GetString());
+
+            var characterIds = conflict.GetProperty("characterIds").EnumerateArray().Select(id => id.GetInt32());
+            var characters = await Task.WhenAll(characterIds.Select(id => client.GetFromJsonAsync<JsonElement>($"/Character/{id}")));
+            CollectionAssert.AreEquivalent(
+                new[] { "Helm Hammerhand", "Wulf", "Fréaláf Hildeson" },
+                characters.Select(character => character.GetProperty("name").GetString()).ToArray());
+            Assert.IsTrue(characters.All(character => character.GetProperty("placeId").GetInt32() == placeId));
+
+            var source = conflict.GetProperty("source");
+            var bookId = source.GetProperty("bookId").GetInt32();
+            var section = source.GetProperty("section").GetString();
+            var filmId = conflict.GetProperty("filmIds").EnumerateArray().Single().GetInt32();
+            var book = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
+            var film = await client.GetFromJsonAsync<JsonElement>($"/Film/{filmId}");
+            Assert.AreEqual("The Return of the King", book.GetProperty("name").GetString());
+            Assert.AreEqual("The Lord of the Rings: The War of the Rohirrim", film.GetProperty("name").GetString());
+            Assert.AreEqual("Appendix A: The House of Eorl", section);
+            Assert.AreEqual(section, film.GetProperty("sourceSection").GetString());
+            Assert.AreEqual(bookId, film.GetProperty("sourceBookId").GetInt32());
+
+            foreach (var record in characters.Append(place).Append(conflict))
+            {
+                var recordSource = record.GetProperty("source");
+                Assert.AreEqual(bookId, recordSource.GetProperty("bookId").GetInt32());
+                Assert.AreEqual(section, recordSource.GetProperty("section").GetString());
+                Assert.IsTrue(Uri.TryCreate(recordSource.GetProperty("url").GetString(), UriKind.Absolute, out _));
+                Assert.IsTrue(record.GetProperty("filmIds").EnumerateArray().Any(id => id.GetInt32() == filmId));
+            }
+        }
+
+        [TestMethod]
+        public async Task DepartureFromRivendellLinksAllNineMembersOfTheFellowship()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var departure = await client.GetFromJsonAsync<JsonElement>("/Event/9");
+            var characterIds = departure.GetProperty("characterIds").EnumerateArray().Select(id => id.GetInt32());
+            var members = await Task.WhenAll(characterIds.Select(id => client.GetFromJsonAsync<JsonElement>($"/Character/{id}")));
+
+            CollectionAssert.AreEquivalent(
+                new[]
+                {
+                    "Frodo Baggins", "Samwise Gamgee", "Meriadoc Brandybuck", "Peregrin Took",
+                    "Aragorn", "Boromir", "Legolas", "Gimli", "Gandalf"
+                },
+                members.Select(character => character.GetProperty("name").GetString()).ToArray());
+        }
+
+        [DataTestMethod]
+        [DataRow(2, "Third Age", 2754, "Edoras", "Freca", "The Return of the King", "The Lord of the Rings: The War of the Rohirrim")]
+        [DataRow(3, "First Age", 510, "Gondolin", "Idril Celebrindal", "The Fall of Gondolin", null)]
+        [DataRow(4, "Second Age", 3319, "Númenor", "Elendil", "The Silmarillion", null)]
+        [DataRow(5, "Third Age", 2941, "Lake-town", "Bard the Bowman", "The Hobbit", "The Hobbit: The Battle of the Five Armies")]
+        [DataRow(6, "Third Age", 2941, "Lonely Mountain", "Thorin Oakenshield", "The Hobbit", "The Hobbit: The Battle of the Five Armies")]
+        [DataRow(7, "Third Age", 3019, "Mount Doom", "Gollum", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(8, "Third Age", 3018, "Rivendell", "Elrond", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(9, "Third Age", 3018, "Rivendell", "Frodo Baggins", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(10, "Third Age", 3019, "Moria", "Durin's Bane", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(11, "Third Age", 3019, "Amon Hen", "Boromir", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(12, "Third Age", 3019, "Hornburg", "Théoden", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(13, "Third Age", 3019, "Isengard", "Treebeard", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(14, "Third Age", 3019, "Ithilien", "Faramir", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(15, "Third Age", 3019, "Cirith Ungol", "Shelob", "The Two Towers", "The Lord of the Rings: The Return of the King")]
+        [DataRow(16, "Third Age", 3019, "Pelennor Fields", "Éowyn", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(17, "Third Age", 3019, "Black Gate", "Aragorn", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(18, "Third Age", 3021, "Grey Havens", "Galadriel", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(19, "Third Age", 3018, "Old Forest", "Tom Bombadil", "The Fellowship of the Ring", null)]
+        [DataRow(20, "Third Age", 3018, "The Prancing Pony", "Barliman Butterbur", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(21, "Third Age", 3018, "Weathertop", "Witch-king of Angmar", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(22, "Third Age", 3018, "Ford of Bruinen", "Glorfindel", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(23, "Third Age", 3018, "Orthanc", "Gwaihir", "The Fellowship of the Ring", "The Lord of the Rings: The Fellowship of the Ring")]
+        [DataRow(24, "Third Age", 3019, "Fangorn Forest", "Uglúk", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(25, "Third Age", 3019, "Fangorn Forest", "Gandalf", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(26, "Third Age", 3019, "Dead Marshes", "Gollum", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(27, "Third Age", 3019, "Henneth Annûn", "Faramir", "The Two Towers", "The Lord of the Rings: The Two Towers")]
+        [DataRow(28, "Third Age", 3019, "Paths of the Dead", "King of the Dead", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(29, "Third Age", 3019, "Osgiliath", "Faramir", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(30, "Third Age", 3019, "Minas Tirith", "Imrahil", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(31, "Third Age", 3019, "Minas Tirith", "Beregond", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(32, "Third Age", 3019, "Tower of Cirith Ungol", "Shagrat", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(33, "Third Age", 3019, "Minas Tirith", "Aragorn", "The Return of the King", "The Lord of the Rings: The Return of the King")]
+        [DataRow(34, "Third Age", 3019, "The Shire", "Saruman", "The Return of the King", null)]
+        public async Task AdditionalEventsLinkToTheirPlacesParticipantsAndSources(
+            int eventId, string age, int year, string placeName, string participantName, string bookTitle, string? filmTitle)
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var entry = await client.GetFromJsonAsync<JsonElement>($"/Event/{eventId}");
+            Assert.AreEqual(age, entry.GetProperty("age").GetString());
+            Assert.AreEqual(year, entry.GetProperty("startYear").GetInt32());
+
+            var placeId = entry.GetProperty("placeId").GetInt32();
+            var place = await client.GetFromJsonAsync<JsonElement>($"/Place/{placeId}");
+            Assert.AreEqual(placeName, place.GetProperty("name").GetString());
+
+            var participants = await Task.WhenAll(entry.GetProperty("characterIds").EnumerateArray()
+                .Select(id => client.GetFromJsonAsync<JsonElement>($"/Character/{id.GetInt32()}")));
+            Assert.IsTrue(participants.Any(participant => participant.GetProperty("name").GetString() == participantName));
+
+            var source = entry.GetProperty("source");
+            var bookId = source.GetProperty("bookId").GetInt32();
+            var book = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
+            Assert.AreEqual(bookTitle, book.GetProperty("name").GetString());
+            Assert.IsFalse(string.IsNullOrWhiteSpace(source.GetProperty("section").GetString()));
+            Assert.IsTrue(Uri.TryCreate(source.GetProperty("url").GetString(), UriKind.Absolute, out _));
+
+            var filmIds = entry.GetProperty("filmIds");
+            if (filmTitle is null)
+            {
+                Assert.AreEqual(0, filmIds.GetArrayLength());
+            }
+            else
+            {
+                var filmId = filmIds.EnumerateArray().Single().GetInt32();
+                var film = await client.GetFromJsonAsync<JsonElement>($"/Film/{filmId}");
+                Assert.AreEqual(filmTitle, film.GetProperty("name").GetString());
+            }
+        }
+
+        [TestMethod]
+        public async Task FlightToTheFordKeepsItsLiteraryParticipantWhenTheFilmChangesTheRole()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var flight = await client.GetFromJsonAsync<JsonElement>("/Event/22");
+            var glorfindel = await client.GetFromJsonAsync<JsonElement>("/Character/40");
+            var arwen = await client.GetFromJsonAsync<JsonElement>("/Character/37");
+            var filmId = flight.GetProperty("filmIds").EnumerateArray().Single().GetInt32();
+            var participants = flight.GetProperty("characterIds").EnumerateArray().Select(id => id.GetInt32()).ToArray();
+
+            CollectionAssert.Contains(participants, glorfindel.GetProperty("characterId").GetInt32());
+            CollectionAssert.DoesNotContain(participants, arwen.GetProperty("characterId").GetInt32());
+            Assert.AreEqual(0, glorfindel.GetProperty("filmIds").GetArrayLength());
+            Assert.IsTrue(arwen.GetProperty("filmIds").EnumerateArray().Any(id => id.GetInt32() == filmId));
         }
     }
 }

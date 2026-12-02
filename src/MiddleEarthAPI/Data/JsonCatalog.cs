@@ -4,6 +4,7 @@ using MiddleEarthAPI.Resources.DataTransferObjects.Response;
 using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
 using System.Text.Json;
@@ -15,6 +16,9 @@ namespace MiddleEarthAPI.Data
         private const string BooksFile = "books.json";
         private const string BookAuthorsFile = "bookAuthors.json";
         private const string FilmsFile = "films.json";
+        private const string CharactersFile = "characters.json";
+        private const string PlacesFile = "places.json";
+        private const string EventsFile = "events.json";
         private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
         {
             RespectNullableAnnotations = true,
@@ -25,6 +29,9 @@ namespace MiddleEarthAPI.Data
         private readonly FrozenDictionary<int, BookRecord> _books;
         private readonly FrozenDictionary<int, PublisherRecord> _publishers;
         private readonly FrozenDictionary<int, Film> _films;
+        private readonly FrozenDictionary<int, Character> _characters;
+        private readonly FrozenDictionary<int, Place> _places;
+        private readonly FrozenDictionary<int, Event> _events;
         private readonly ILookup<int, Contribution> _contributions;
 
         private JsonCatalog(
@@ -32,12 +39,18 @@ namespace MiddleEarthAPI.Data
             FrozenDictionary<int, BookRecord> books,
             FrozenDictionary<int, PublisherRecord> publishers,
             FrozenDictionary<int, Film> films,
+            FrozenDictionary<int, Character> characters,
+            FrozenDictionary<int, Place> places,
+            FrozenDictionary<int, Event> events,
             ILookup<int, Contribution> contributions)
         {
             _authors = authors;
             _books = books;
             _publishers = publishers;
             _films = films;
+            _characters = characters;
+            _places = places;
+            _events = events;
             _contributions = contributions;
         }
 
@@ -49,6 +62,9 @@ namespace MiddleEarthAPI.Data
             var roles = ReadIndex<RoleRecord>(directory, "roles.json", nameof(RoleRecord.RoleId), role => role.RoleId);
             var bookAuthors = ReadIndex<BookAuthorRecord>(directory, BookAuthorsFile, nameof(BookAuthorRecord.BookAuthorId), link => link.BookAuthorId);
             var films = ReadIndex<Film>(directory, FilmsFile, nameof(Film.FilmId), film => film.FilmId);
+            var characters = ReadIndex<Character>(directory, CharactersFile, nameof(Character.CharacterId), character => character.CharacterId);
+            var places = ReadIndex<Place>(directory, PlacesFile, nameof(Place.PlaceId), place => place.PlaceId);
+            var events = ReadIndex<Event>(directory, EventsFile, nameof(Event.EventId), entry => entry.EventId);
 
             foreach (var book in books.Values)
             {
@@ -79,7 +95,56 @@ namespace MiddleEarthAPI.Data
                     Resolve(authors, link.AuthorId, BookAuthorsFile, link.BookAuthorId, nameof(link.AuthorId)).Name,
                     Resolve(roles, link.RoleId, BookAuthorsFile, link.BookAuthorId, nameof(link.RoleId)).AuthorRole));
 
-            return new JsonCatalog(authors, books, publishers, films, contributions);
+            foreach (var character in characters.Values)
+            {
+                ValidateSource(character.Source, character.FilmIds, CharactersFile, character.CharacterId);
+                if (character.PlaceId is int placeId)
+                {
+                    Resolve(places, placeId, CharactersFile, character.CharacterId, nameof(character.PlaceId));
+                }
+            }
+
+            foreach (var place in places.Values)
+            {
+                ValidateSource(place.Source, place.FilmIds, PlacesFile, place.PlaceId);
+            }
+
+            foreach (var entry in events.Values)
+            {
+                ValidateSource(entry.Source, entry.FilmIds, EventsFile, entry.EventId);
+                Resolve(places, entry.PlaceId, EventsFile, entry.EventId, nameof(entry.PlaceId));
+                foreach (var characterId in entry.CharacterIds)
+                {
+                    Resolve(characters, characterId, EventsFile, entry.EventId, nameof(entry.CharacterIds));
+                }
+
+                if (entry.EndYear is int endYear && (entry.StartYear is not int startYear || endYear < startYear))
+                {
+                    throw new InvalidDataException($"{EventsFile}, record ID {entry.EventId}: EndYear requires a StartYear and cannot precede it.");
+                }
+            }
+
+            return new JsonCatalog(authors, books, publishers, films, characters, places, events, contributions);
+
+            void ValidateSource(LiterarySource source, ImmutableArray<int> filmIds, string file, int recordId)
+            {
+                Resolve(books, source.BookId, file, recordId, "Source.BookId");
+                if (string.IsNullOrWhiteSpace(source.Section))
+                {
+                    throw new InvalidDataException($"{file}, record ID {recordId}: Source.Section is required.");
+                }
+
+                if (!Uri.TryCreate(source.Url, UriKind.Absolute, out var url) ||
+                    (url.Scheme != Uri.UriSchemeHttps && url.Scheme != Uri.UriSchemeHttp))
+                {
+                    throw new InvalidDataException($"{file}, record ID {recordId}: Source.Url must be an absolute HTTP or HTTPS URL.");
+                }
+
+                foreach (var filmId in filmIds)
+                {
+                    Resolve(films, filmId, file, recordId, "FilmIds");
+                }
+            }
         }
 
         public IReadOnlyList<Author> GetAuthors() => _authors.Values.OrderBy(author => author.AuthorId)
@@ -140,6 +205,18 @@ namespace MiddleEarthAPI.Data
         public IReadOnlyList<Film> GetFilms() => _films.Values.OrderBy(film => film.FilmId).ToArray();
 
         public Film? GetFilmById(int id) => _films.GetValueOrDefault(id);
+
+        public IReadOnlyList<Character> GetCharacters() => _characters.Values.OrderBy(character => character.CharacterId).ToArray();
+
+        public Character? GetCharacterById(int id) => _characters.GetValueOrDefault(id);
+
+        public IReadOnlyList<Place> GetPlaces() => _places.Values.OrderBy(place => place.PlaceId).ToArray();
+
+        public Place? GetPlaceById(int id) => _places.GetValueOrDefault(id);
+
+        public IReadOnlyList<Event> GetEvents() => _events.Values.OrderBy(entry => entry.EventId).ToArray();
+
+        public Event? GetEventById(int id) => _events.GetValueOrDefault(id);
 
         private static FrozenDictionary<int, T> ReadIndex<T>(
             string directory, string file, string idField, Func<T, int> getId) where T : class

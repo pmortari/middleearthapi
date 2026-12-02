@@ -1,0 +1,804 @@
+[
+  {
+    "characterId": 1,
+    "name": "Helm Hammerhand",
+    "description": "Son of Gram and ninth king of Rohan. He took refuge at the Hornburg after Wulf seized Edoras. Helm died during the Long Winter, and his nephew Fréaláf succeeded him.",
+    "placeId": 1,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: The House of Eorl",
+      "url": "https://www.encyclopedia-of-arda.com/h/helm.php"
+    },
+    "filmIds": [
+      10
+    ]
+  },
+  {
+    "characterId": 2,
+    "name": "Wulf",
+    "description": "Son of Freca, a lord of Rohan's western marches. Wulf led an invasion from the west, seized Edoras, and claimed the throne. Fréaláf defeated him when the Rohirrim retook the capital.",
+    "placeId": 1,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: The House of Eorl",
+      "url": "https://tolkiengateway.net/wiki/Wulf"
+    },
+    "filmIds": [
+      10
+    ]
+  },
+  {
+    "characterId": 3,
+    "name": "Freca",
+    "description": "A lord of Rohan's western marches and Wulf's father. He sought a marriage between Wulf and Helm's daughter, and died after Helm struck him at Edoras.",
+    "placeId": 1,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: The House of Eorl",
+      "url": "https://www.encyclopedia-of-arda.com/f/freca.php"
+    },
+    "filmIds": [
+      10
+    ]
+  },
+  {
+    "characterId": 4,
+    "name": "Fréaláf Hildeson",
+    "description": "Helm Hammerhand's nephew. He retook Edoras after the Long Winter, defeated Wulf, and became king of Rohan.",
+    "placeId": 1,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: The House of Eorl",
+      "url": "https://www.encyclopedia-of-arda.com/h/hildeson.php"
+    },
+    "filmIds": [
+      10
+    ]
+  },
+  {
+    "characterId": 5,
+    "name": "Tuor",
+    "description": "A man sent by Ulmo to warn Turgon. Tuor married Idril and helped lead survivors out of Gondolin when the city fell.",
+    "placeId": 4,
+    "source": {
+      "bookId": 1,
+      "section": "Of Tuor and the Fall of Gondolin",
+      "url": "https://www.encyclopedia-of-arda.com/t/tuor.php"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 6,
+    "name": "Idril Celebrindal",
+    "description": "Daughter of Turgon, wife of Tuor, and mother of Eärendil. She secretly prepared the passage through which survivors escaped Gondolin.",
+    "placeId": 4,
+    "source": {
+      "bookId": 1,
+      "section": "Of Tuor and the Fall of Gondolin",
+      "url": "https://www.encyclopedia-of-arda.com/i/idril.php"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 7,
+    "name": "Elendil",
+    "description": "A leader of the Faithful who escaped Númenor with his sons Isildur and Anárion. The survivors established Arnor and Gondor in Middle-earth.",
+    "placeId": 5,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://www.encyclopedia-of-arda.com/e/elendil.php"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 8,
+    "name": "Isildur",
+    "description": "Eldest son of Elendil and one of the Faithful who escaped Númenor. Before the Downfall, he preserved a fruit of the White Tree Nimloth.",
+    "placeId": 5,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://www.encyclopedia-of-arda.com/i/isildur.php"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 9,
+    "name": "Ar-Pharazôn",
+    "description": "The last king of Númenor. Under Sauron's influence, he assembled a fleet and sailed against the Valar.",
+    "placeId": 5,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://www.encyclopedia-of-arda.com/a/arpharazon.php"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 10,
+    "name": "Bilbo Baggins",
+    "description": "A hobbit of the Shire recruited at Bag End to help Thorin's company reclaim the Lonely Mountain.",
+    "placeId": 8,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 1: An Unexpected Party",
+      "url": "https://www.encyclopedia-of-arda.com/u/unexpectedparty.php"
+    },
+    "filmIds": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 11,
+    "name": "Thorin Oakenshield",
+    "description": "Heir to the Dwarf-kingdom of Erebor who led the expedition to recover it from Smaug. He was mortally wounded in the Battle of Five Armies.",
+    "placeId": 6,
+    "source": {
+      "bookId": 3,
+      "section": "Chapters 17–18: The Clouds Burst; The Return Journey",
+      "url": "https://www.encyclopedia-of-arda.com/t/thorin.php"
+    },
+    "filmIds": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 12,
+    "name": "Smaug",
+    "description": "A dragon who seized the Lonely Mountain and its treasure. During his attack on Lake-town, Bard shot him down.",
+    "placeId": 6,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 14: Fire and Water",
+      "url": "https://www.encyclopedia-of-arda.com/s/smaug.php"
+    },
+    "filmIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 13,
+    "name": "Bard the Bowman",
+    "description": "A defender of Lake-town who killed Smaug with the Black Arrow. He later led the Lake-men at the Battle of Five Armies.",
+    "placeId": 7,
+    "source": {
+      "bookId": 3,
+      "section": "Chapters 14 and 17: Fire and Water; The Clouds Burst",
+      "url": "https://www.encyclopedia-of-arda.com/b/bowman.php"
+    },
+    "filmIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 14,
+    "name": "Frodo Baggins",
+    "description": "A hobbit of the Shire who carried the One Ring to the Cracks of Doom, where the Ring overcame his resolve to destroy it.",
+    "placeId": 8,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 3: Mount Doom",
+      "url": "https://www.encyclopedia-of-arda.com/n/ninefingered.php"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 15,
+    "name": "Samwise Gamgee",
+    "description": "A hobbit of the Shire who accompanied Frodo to Mordor and carried him part of the way up Mount Doom.",
+    "placeId": 8,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 3: Mount Doom",
+      "url": "https://www.encyclopedia-of-arda.com/q/questofmountdoom.html"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 16,
+    "name": "Gollum",
+    "description": "Once called Sméagol, he had possessed the One Ring for centuries before losing it. He agreed to guide Frodo and Sam after they caught him in the Emyn Muil.",
+    "placeId": 31,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 1: The Taming of Sméagol",
+      "url": "https://www.encyclopedia-of-arda.com/g/gollum.php"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 17,
+    "name": "Sauron",
+    "description": "The Dark Lord who forged the One Ring in Mount Doom. His influence over Ar-Pharazôn helped bring about the Downfall of Númenor.",
+    "placeId": 9,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth; Of the Rings of Power and the Third Age",
+      "url": "https://www.encyclopedia-of-arda.com/s/sauron.php"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "characterId": 18,
+    "name": "Meriadoc Brandybuck",
+    "description": "Known as Merry, he left the Shire with Frodo and joined the Fellowship. He later rode to the Pelennor Fields with Éowyn and helped her defeat the Witch-king.",
+    "placeId": 8,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Meriadoc_Brandybuck"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 19,
+    "name": "Peregrin Took",
+    "description": "Known as Pippin, he was the youngest hobbit in the Fellowship. In Minas Tirith he swore service to Denethor and later sought Gandalf's help to save Faramir.",
+    "placeId": 8,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapters 1 and 7: Minas Tirith; The Pyre of Denethor",
+      "url": "https://tolkiengateway.net/wiki/Peregrin_Took"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 20,
+    "name": "Aragorn",
+    "description": "A Ranger known as Strider who guided the hobbits from Bree. As Isildur's heir, he was crowned King Elessar after the War of the Ring.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 5: The Steward and the King",
+      "url": "https://tolkiengateway.net/wiki/Aragorn"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 21,
+    "name": "Boromir",
+    "description": "Elder son of Denethor and a captain of Gondor. He joined the Fellowship and tried to take the Ring from Frodo before defending Merry and Pippin against Orcs.",
+    "placeId": 23,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 1: The Departure of Boromir",
+      "url": "https://tolkiengateway.net/wiki/Boromir"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 22,
+    "name": "Legolas",
+    "description": "Son of Thranduil. He came to Rivendell with news of Gollum's escape and joined the Fellowship as its Elven member.",
+    "placeId": 10,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapters 2–3: The Council of Elrond; The Ring Goes South",
+      "url": "https://tolkiengateway.net/wiki/Legolas"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 23,
+    "name": "Gimli",
+    "description": "Son of Glóin and the Dwarf of the Fellowship. He passed through Moria with the company and became a close friend of Legolas.",
+    "placeId": 11,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapters 3–5: The Ring Goes South to The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Gimli"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 24,
+    "name": "Gandalf",
+    "description": "A Wizard who guided the Fellowship through Moria. He confronted a Balrog at the bridge of Khazad-dûm and fell into the abyss with it.",
+    "placeId": 11,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Gandalf"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 25,
+    "name": "Elrond",
+    "description": "Master of Rivendell and father of Arwen. He convened the council that determined the fate of the One Ring.",
+    "placeId": 10,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 2: The Council of Elrond",
+      "url": "https://tolkiengateway.net/wiki/Elrond"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 26,
+    "name": "Galadriel",
+    "description": "The Lady of Lothlórien, who received the Fellowship and let Frodo and Sam look into her Mirror.",
+    "placeId": 12,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 7: The Mirror of Galadriel",
+      "url": "https://tolkiengateway.net/wiki/Galadriel"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "characterId": 27,
+    "name": "Théoden",
+    "description": "King of Rohan. Following Gandalf's arrival at Edoras, he took command of his riders and led the defence of the Hornburg.",
+    "placeId": 2,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapters 6–7: The King of the Golden Hall; Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Th%C3%A9oden"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 28,
+    "name": "Éowyn",
+    "description": "Niece of Théoden and sister of Éomer. She rode to the Pelennor Fields in disguise and struck down the Witch-king with Merry's help.",
+    "placeId": 2,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/%C3%89owyn"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 29,
+    "name": "Éomer",
+    "description": "Théoden's nephew and a Marshal of the Riddermark. He fought at the Pelennor Fields and succeeded Théoden as king of Rohan.",
+    "placeId": 1,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/%C3%89omer"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 30,
+    "name": "Saruman",
+    "description": "A Wizard who made Isengard his stronghold and sent its forces against Rohan. After the Ents took Isengard, he remained in the tower of Orthanc.",
+    "placeId": 15,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapters 9–10: Flotsam and Jetsam; The Voice of Saruman",
+      "url": "https://tolkiengateway.net/wiki/Saruman"
+    },
+    "filmIds": [
+      1,
+      2
+    ]
+  },
+  {
+    "characterId": 31,
+    "name": "Gríma Wormtongue",
+    "description": "A counsellor at Théoden's court who served Saruman. When Gandalf confronted him at Edoras, Gríma left Rohan for Isengard.",
+    "placeId": 2,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 6: The King of the Golden Hall",
+      "url": "https://tolkiengateway.net/wiki/Gr%C3%ADma_Wormtongue"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 32,
+    "name": "Treebeard",
+    "description": "An Ent of Fangorn who took in Merry and Pippin and led the Ents against Isengard.",
+    "placeId": 14,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapters 4 and 9: Treebeard; Flotsam and Jetsam",
+      "url": "https://tolkiengateway.net/wiki/Treebeard"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 33,
+    "name": "Faramir",
+    "description": "Younger son of Denethor and captain of Gondor's Rangers in Ithilien. After meeting Frodo and Sam, he let them continue their journey towards Mordor.",
+    "placeId": 21,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapters 5–7: The Window on the West to Journey to the Cross-roads",
+      "url": "https://tolkiengateway.net/wiki/Faramir"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 34,
+    "name": "Denethor II",
+    "description": "Ruling Steward of Gondor and father of Boromir and Faramir. He despaired during the siege of Minas Tirith and died on his own pyre.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapters 1 and 7: Minas Tirith; The Pyre of Denethor",
+      "url": "https://tolkiengateway.net/wiki/Denethor"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 35,
+    "name": "Witch-king of Angmar",
+    "description": "Chief of the Nazgûl and commander of the assault on Minas Tirith. He fell at the Pelennor Fields after Merry wounded him and Éowyn struck the final blow.",
+    "placeId": 17,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapters 4 and 6: The Siege of Gondor; The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Witch-king_of_Angmar"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "characterId": 36,
+    "name": "Shelob",
+    "description": "A giant spider that lived in the tunnels at Cirith Ungol. She stung Frodo and was driven back by Sam.",
+    "placeId": 18,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapters 9–10: Shelob's Lair; The Choices of Master Samwise",
+      "url": "https://tolkiengateway.net/wiki/Shelob"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 37,
+    "name": "Arwen",
+    "description": "Daughter of Elrond. She chose a mortal life with Aragorn and became Queen of Gondor after their marriage.",
+    "placeId": 10,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: The Tale of Aragorn and Arwen",
+      "url": "https://tolkiengateway.net/wiki/Arwen"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 38,
+    "name": "Durin's Bane",
+    "description": "The Balrog that drove the Dwarves from Khazad-dûm. It confronted the Fellowship in Moria and dragged Gandalf into the abyss at the bridge.",
+    "placeId": 11,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Durin%27s_Bane"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 39,
+    "name": "Barliman Butterbur",
+    "description": "The innkeeper of the Prancing Pony in Bree. He received Frodo's party and eventually gave Frodo the letter that Gandalf had left with him.",
+    "placeId": 25,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 9–10: At the Sign of The Prancing Pony; Strider",
+      "url": "https://tolkiengateway.net/wiki/Barliman_Butterbur"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 40,
+    "name": "Glorfindel",
+    "description": "An Elf-lord of Rivendell sent to find the hobbits. He met the wounded Frodo and lent him his horse Asfaloth for the escape to the Ford of Bruinen.",
+    "placeId": 27,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 12: Flight to the Ford",
+      "url": "https://tolkiengateway.net/wiki/Glorfindel"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 41,
+    "name": "Tom Bombadil",
+    "description": "A figure who lived near the Old Forest with Goldberry. He freed Merry and Pippin from Old Man Willow and sheltered the four hobbits.",
+    "placeId": 28,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 6–7: The Old Forest; In the House of Tom Bombadil",
+      "url": "https://tolkiengateway.net/wiki/Tom_Bombadil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 42,
+    "name": "Goldberry",
+    "description": "Known as the River-daughter, she welcomed Frodo and his companions to the home she shared with Tom Bombadil.",
+    "placeId": 28,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 7: In the House of Tom Bombadil",
+      "url": "https://tolkiengateway.net/wiki/Goldberry"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 43,
+    "name": "Old Man Willow",
+    "description": "A willow in the Old Forest that lulled the travellers and trapped Merry and Pippin until Tom Bombadil rescued them.",
+    "placeId": 28,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 6: The Old Forest",
+      "url": "https://tolkiengateway.net/wiki/Old_Man_Willow"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 44,
+    "name": "Théodred",
+    "description": "Théoden's son and heir, who fell defending Rohan against Saruman's forces at the First Battle of the Fords of Isen.",
+    "placeId": 1,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 2: The Riders of Rohan",
+      "url": "https://tolkiengateway.net/wiki/Th%C3%A9odred"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 45,
+    "name": "Háma",
+    "description": "Théoden's doorward at Meduseld. He let Gandalf enter with his staff and later fell defending the Hornburg.",
+    "placeId": 2,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapters 6–7: The King of the Golden Hall; Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/H%C3%A1ma"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 46,
+    "name": "Gamling",
+    "description": "A Rohirrim commander at Helm's Dike when Théoden arrived. He helped organise the defence of the Hornburg as Saruman's army advanced.",
+    "placeId": 3,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 7: Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Gamling"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 47,
+    "name": "Erkenbrand",
+    "description": "Lord of the Westfold. He arrived with Gandalf and a force of foot soldiers at dawn to help relieve the besieged Hornburg.",
+    "placeId": 3,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 7: Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Erkenbrand"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 48,
+    "name": "Uglúk",
+    "description": "The leader of Saruman's Uruk-hai who carried Merry and Pippin towards Isengard. Éomer killed him in the fighting near Fangorn.",
+    "placeId": 14,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 3: The Uruk-hai",
+      "url": "https://tolkiengateway.net/wiki/Ugl%C3%BAk"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 49,
+    "name": "Grishnákh",
+    "description": "An Orc from Mordor who tried to carry Merry and Pippin away from the other Orcs. A Rider of Rohan killed him before the hobbits escaped into Fangorn.",
+    "placeId": 14,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 3: The Uruk-hai",
+      "url": "https://tolkiengateway.net/wiki/Grishn%C3%A1kh"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 50,
+    "name": "Gwaihir",
+    "description": "The Windlord of the Great Eagles, who carried Gandalf away from his imprisonment on the tower of Orthanc.",
+    "placeId": 29,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 2: The Council of Elrond",
+      "url": "https://tolkiengateway.net/wiki/Gwaihir"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 51,
+    "name": "King of the Dead",
+    "description": "Leader of the men who broke their oath to Isildur. Aragorn summoned them and released them from the oath after they helped him take the ships at Pelargir.",
+    "placeId": 34,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapters 2 and 9: The Passing of the Grey Company; The Last Debate",
+      "url": "https://tolkiengateway.net/wiki/King_of_the_Dead"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 52,
+    "name": "Beregond",
+    "description": "A Guard of the Citadel who befriended Pippin in Minas Tirith and helped prevent Denethor's servants from burning Faramir alive.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapters 1 and 7: Minas Tirith; The Pyre of Denethor",
+      "url": "https://tolkiengateway.net/wiki/Beregond"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 53,
+    "name": "Imrahil",
+    "description": "Prince of Dol Amroth. He rode out from Minas Tirith to protect the retreating defenders and brought the wounded Faramir back to the city.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 4: The Siege of Gondor",
+      "url": "https://tolkiengateway.net/wiki/Imrahil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 54,
+    "name": "Damrod",
+    "description": "A Ranger of Ithilien serving under Faramir. He helped guard Frodo and Sam while the Rangers ambushed a company of Southrons.",
+    "placeId": 21,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 4: Of Herbs and Stewed Rabbit",
+      "url": "https://tolkiengateway.net/wiki/Damrod"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "characterId": 55,
+    "name": "Gorbag",
+    "description": "An Orc captain from Minas Morgul who helped bring Frodo to the Tower of Cirith Ungol. A quarrel with Shagrat over the prisoner's belongings turned into a fight between their companies.",
+    "placeId": 35,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 1: The Tower of Cirith Ungol",
+      "url": "https://tolkiengateway.net/wiki/Gorbag"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 56,
+    "name": "Shagrat",
+    "description": "The Orc captain of the Tower of Cirith Ungol. After his company fought Gorbag's over Frodo's belongings, Shagrat escaped with items taken from the prisoner.",
+    "placeId": 35,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 1: The Tower of Cirith Ungol",
+      "url": "https://tolkiengateway.net/wiki/Shagrat"
+    },
+    "filmIds": [
+      3
+    ]
+  }
+]
