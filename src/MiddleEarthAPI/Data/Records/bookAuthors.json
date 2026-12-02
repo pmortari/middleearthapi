@@ -10,5 +10,17 @@
     "authorId": 2,
     "roleId": 2,
     "bookId": 1
+  },
+  {
+    "bookAuthorId": 3,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 3
+  },
+  {
+    "bookAuthorId": 4,
+    "authorId": 1,
+    "roleId": 1,
+    "bookId": 4
   }
 ]

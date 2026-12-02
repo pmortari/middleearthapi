@@ -4,12 +4,20 @@
     "name": "The Silmarillion",
     "originalReleaseDate": "1977-09-15",
     "pages": 365,
-    "publisherId": 1    
+    "publisherId": 1
   },
   {
-    "bookId": 2,
-    "name": "Test",
-    "originalReleaseDate": "2021-01-12",
-    "pages": 350
+    "bookId": 3,
+    "name": "The Hobbit",
+    "originalReleaseDate": "1937-09-21",
+    "pages": 310,
+    "publisherId": 1
+  },
+  {
+    "bookId": 4,
+    "name": "The Fellowship of the Ring",
+    "originalReleaseDate": "1954-07-29",
+    "pages": 423,
+    "publisherId": 1
   }
 ]

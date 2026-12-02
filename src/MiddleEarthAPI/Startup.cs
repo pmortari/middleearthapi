@@ -1,17 +1,10 @@
 ﻿using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
-using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.OpenApi.Models;
 using MiddleEarthAPI.Data;
-using MiddleEarthAPI.Data.Repositories;
-using MiddleEarthAPI.Data.Repositories.Interfaces;
-using MiddleEarthAPI.Resources;
 using MiddleEarthAPI.Resources.Extensions;
-using MiddleEarthAPI.Services;
-using MiddleEarthAPI.Services.Interfaces;
 using System;
 using System.IO;
 using System.Reflection;
@@ -22,18 +15,16 @@ namespace MiddleEarthAPI
     {
         private readonly IWebHostEnvironment _environment;
 
-        public Startup(IConfiguration configuration, IWebHostEnvironment environment)
+        public Startup(IWebHostEnvironment environment)
         {
-            Configuration = configuration;
             _environment = environment;
         }
-
-        public IConfiguration Configuration { get; }
 
         public void ConfigureServices(IServiceCollection services)
         {
             SwaggerDocumentInfoSetup(services);
-            services.AddAutoMapper(options => options.LicenseKey = Configuration["AutoMapper:LicenseKey"], typeof(Startup));
+            var recordsPath = Path.Combine(_environment.ContentRootPath, "Data", "Records");
+            services.AddSingleton(JsonCatalog.Load(recordsPath));
 
             services.AddControllers()
                 .AddJsonOptions(options =>
@@ -41,24 +32,11 @@ namespace MiddleEarthAPI
                     options.JsonSerializerOptions.DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull;
                     options.JsonSerializerOptions.Converters.Add(new DateConverter());
                 });
-
-            services.AddDbContext<MiddleEarthDataContext>(options => options.UseInMemoryDatabase("MiddleEarthData"));
-            services.AddScoped<IDataContextService, DataContextService>();
-            services.AddScoped<IDataContextRepository, DataContextRepository>();
-            services.AddScoped<IBookService, BookService>();
-            services.AddScoped<IBookRepository, BookRepository>();
-            services.AddScoped<IAuthorService, AuthorService>();
-            services.AddScoped<IAuthorRepository, AuthorRepository>();
-            services.AddScoped<IPublisherService, PublisherService>();
-            services.AddScoped<IPublisherRepository, PublisherRepository>();
-            services.Configure<Settings>(Configuration.GetSection("Settings"));
         }
 
         public void Configure(IApplicationBuilder application)
         {
             SwaggerSetup(application);
-
-            LoadInMemoryData(application);
 
             if (_environment.IsDevelopment())
             {
@@ -75,13 +53,6 @@ namespace MiddleEarthAPI
             {
                 endpoints.MapControllers();
             });
-        }
-
-        private static void LoadInMemoryData(IApplicationBuilder application)
-        {
-            var scope = application.ApplicationServices.CreateScope();
-            var service = scope.ServiceProvider.GetService<IDataContextService>();
-            service.LoadInMemoryData();
         }
 
         private static void SwaggerDocumentInfoSetup(IServiceCollection services)

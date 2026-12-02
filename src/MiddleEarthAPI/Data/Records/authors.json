@@ -1,10 +1,10 @@
 [
   {
-    "writerId": 1,
+    "authorId": 1,
     "name": "John Ronald Reuel (J.R.R.) Tolkien"
   },
   {
-    "writerId": 2,
+    "authorId": 2,
     "name": "Christopher John Reuel Tolkien"
   }
 ]

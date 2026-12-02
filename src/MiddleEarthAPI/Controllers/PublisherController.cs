@@ -1,9 +1,8 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.Logging;
-using MiddleEarthAPI.Services.Interfaces;
+using MiddleEarthAPI.Data;
+using MiddleEarthAPI.Resources.DataTransferObjects.Response;
 using System.Collections.Generic;
-using System.Threading.Tasks;
 
 namespace MiddleEarthAPI.Controllers
 {
@@ -12,56 +11,26 @@ namespace MiddleEarthAPI.Controllers
     [Produces("application/json")]
     public class PublisherController : ControllerBase
     {
-        private const string ComponentName = "[PublisherControler]";
-        private readonly IPublisherService _publisherService;
-        private readonly ILogger _logger;
+        private readonly JsonCatalog _catalog;
 
-        public PublisherController(ILogger<PublisherController> logger,
-                              IPublisherService publisherService)
+        public PublisherController(JsonCatalog catalog)
         {
-            _logger = logger;
-            _publisherService = publisherService;
+            _catalog = catalog;
         }
 
-        /// <summary>
-        /// Returns a list of the publishers of the books from the Middle Earth
-        /// </summary>
-        /// <returns></returns>
+        /// <summary>Returns the publishers in the catalog.</summary>
         [HttpGet]
-        [ProducesResponseType((typeof(ICollection<Resources.DataTransferObjects.Response.Publisher>)), StatusCodes.Status200OK)]
-        public async Task<IActionResult> GetPublishers()
-        {
-            _logger.LogInformation($"{ComponentName} - Retrieving publishers through GetPublishers");
+        [ProducesResponseType(typeof(IReadOnlyList<Publisher>), StatusCodes.Status200OK)]
+        public ActionResult<IReadOnlyList<Publisher>> GetPublishers() => Ok(_catalog.GetPublishers());
 
-            var publishers = await _publisherService.GetPublishers();
-
-            _logger.LogInformation($"{ComponentName} - Retrieved {publishers.Count} books through GetPublishers");
-
-            return Ok(publishers);
-        }
-
-        /// <summary>
-        /// Returns information regarding a publisher by its id
-        /// </summary>
-        /// <param name="id"></param>
-        /// <returns></returns>
+        /// <summary>Returns a publisher by its catalog ID.</summary>
         [HttpGet("{id:int}")]
-        [ProducesResponseType((typeof(Resources.DataTransferObjects.Response.Publisher)), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(DetailedPublisher), StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
-        public async Task<IActionResult> GetPublisherById(int id)
+        public ActionResult<DetailedPublisher> GetPublisherById(int id)
         {
-            _logger.LogInformation($"{ComponentName} - Retrieving publisher through GetPublisherById with the following id: {id}");
-
-            var publisher = await _publisherService.GetPublisherById(id);
-
-            if (publisher == null)
-            {
-                return NotFound();
-            }
-
-            _logger.LogInformation($"{ComponentName} - Retrieved publisher with id {id} through GetPublisherById");
-
-            return Ok(publisher);
+            var result = _catalog.GetPublisherById(id);
+            return result is null ? NotFound() : Ok(result);
         }
     }
 }
