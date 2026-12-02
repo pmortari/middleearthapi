@@ -2,5 +2,9 @@
   {
     "publisherId": 1,
     "name": "George Allen & Unwin"
+  },
+  {
+    "publisherId": 2,
+    "name": "HarperCollins"
   }
 ]

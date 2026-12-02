@@ -6,5 +6,9 @@
   {
     "roleId": 2,
     "authorRole": "Editor"
+  },
+  {
+    "roleId": 3,
+    "authorRole": "Editorial Assistant"
   }
 ]

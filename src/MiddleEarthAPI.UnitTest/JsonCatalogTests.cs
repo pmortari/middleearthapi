@@ -13,6 +13,7 @@ namespace MiddleEarthAPI.UnitTest
         [DataRow("authors.json", "[{\"authorId\":1,\"name\":\"First\"},{\"authorId\":1,\"name\":\"Second\"}]", "authors.json", "record #2: AuthorId")]
         [DataRow("bookAuthors.json", "[{\"bookAuthorId\":1,\"bookId\":1,\"authorId\":999,\"roleId\":1}]", "bookAuthors.json, record ID 1", "AuthorId references unknown ID 999")]
         [DataRow("roles.json", "[{", "roles.json", "LineNumber")]
+        [DataRow("films.json", "[{\"filmId\":1,\"name\":\"Film\",\"releaseYear\":2001,\"director\":\"Director\",\"sourceBookId\":999,\"sourceUrl\":\"https://example.com\"}]", "films.json, record ID 1", "SourceBookId references unknown ID 999")]
         public void InvalidCatalogReportsTheFileAndField(string file, string? json, string expectedFile, string expectedDetail)
         {
             var directory = Directory.CreateTempSubdirectory();

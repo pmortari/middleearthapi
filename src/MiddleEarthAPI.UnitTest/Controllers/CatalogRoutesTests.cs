@@ -15,6 +15,7 @@ namespace MiddleEarthAPI.UnitTest.Controllers
         [DataTestMethod]
         [DataRow("Author", "authorId")]
         [DataRow("Book", "bookId")]
+        [DataRow("Film", "filmId")]
         [DataRow("Publisher", "publisherId")]
         public async Task CatalogRoutesReturnListDetailAndNotFound(string resource, string idField)
         {
@@ -47,6 +48,8 @@ namespace MiddleEarthAPI.UnitTest.Controllers
             var book = await client.GetFromJsonAsync<JsonElement>("/Book/1");
             Assert.AreEqual("1977-09-15", book.GetProperty("originalReleaseDate").GetString());
             Assert.AreEqual("George Allen & Unwin", book.GetProperty("publisher").GetString());
+            Assert.AreEqual("First UK edition", book.GetProperty("edition").GetString());
+            Assert.IsTrue(book.GetProperty("sourceUrl").GetString()!.StartsWith("https://", StringComparison.Ordinal));
 
             var contributors = book.GetProperty("authors").EnumerateArray()
                 .Select(author => (author.GetProperty("name").GetString(), author.GetProperty("role").GetString()))
@@ -57,6 +60,35 @@ namespace MiddleEarthAPI.UnitTest.Controllers
 
             using var testBook = await client.GetAsync("/Book/2");
             Assert.AreEqual(HttpStatusCode.NotFound, testBook.StatusCode);
+        }
+
+        [TestMethod]
+        public async Task AuthorDetailIncludesBiographicalDatesAndSource()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var author = await client.GetFromJsonAsync<JsonElement>("/Author/2");
+            Assert.AreEqual("1924-11-21", author.GetProperty("birthDate").GetString());
+            Assert.AreEqual("2020-01-16", author.GetProperty("deathDate").GetString());
+            StringAssert.Contains(author.GetProperty("biography").GetString()!, "The Silmarillion");
+            Assert.IsTrue(Uri.TryCreate(author.GetProperty("sourceUrl").GetString(), UriKind.Absolute, out _));
+        }
+
+        [TestMethod]
+        public async Task FilmDetailLinksToItsLiterarySource()
+        {
+            using var app = new WebApplicationFactory<Program>();
+            using var client = app.CreateClient(new WebApplicationFactoryClientOptions { BaseAddress = new Uri("https://localhost") });
+
+            var film = await client.GetFromJsonAsync<JsonElement>("/Film/4");
+            Assert.AreEqual("Peter Jackson", film.GetProperty("director").GetString());
+            Assert.AreEqual(2012, film.GetProperty("releaseYear").GetInt32());
+            Assert.IsTrue(Uri.TryCreate(film.GetProperty("sourceUrl").GetString(), UriKind.Absolute, out _));
+
+            var bookId = film.GetProperty("sourceBookId").GetInt32();
+            var book = await client.GetFromJsonAsync<JsonElement>($"/Book/{bookId}");
+            Assert.AreEqual("The Hobbit", book.GetProperty("name").GetString());
         }
     }
 }

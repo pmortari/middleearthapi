@@ -15,6 +15,10 @@ namespace MiddleEarthAPI.Resources.DataTransferObjects.Response
 
         public string Publisher { get; set; }
 
+        public string Edition { get; set; }
+
+        public string SourceUrl { get; set; }
+
         public IList<BookWriter> Authors { get; set; }
     }
 }

@@ -12,15 +12,16 @@ This project is not complete by now, but I plan to include more and more scenari
 
 ## What is included
 
-A read-only catalog of authors, books, and publishers. The API loads the versioned JSON files once at startup and serves requests from memory. It runs without a database or an external data service.
+A read-only catalog of authors, books, publishers, and films. The API loads the versioned JSON files once at startup and serves requests from memory. It runs without a database or an external data service.
 
 | Lists | Details |
 | --- | --- |
 | `GET /Author` | `GET /Author/{id}` |
 | `GET /Book` | `GET /Book/{id}` |
 | `GET /Publisher` | `GET /Publisher/{id}` |
+| `GET /Film` | `GET /Film/{id}` |
 
-Detail endpoints return `404` for unknown IDs. Book details include the publisher and each contributor's role.
+Detail endpoints return `404` for unknown IDs. Author details include a short biography, life dates, and a reference. Book details include the publisher, edition, reference, and contributor credits. Film records include the director, original release year, filmographic reference, and a `sourceBookId` that can be followed with `GET /Book/{id}`.
 
 ## How to use
 
@@ -44,10 +45,6 @@ Keep the contents of the published directory together. The application finds `Da
 
 Edit the files in [Data/Records](src/MiddleEarthAPI/Data/Records) and run the tests. Use a new positive integer ID for each record and keep existing IDs stable. In `bookAuthors.json`, reference the book, author, and role IDs from their respective files. Each book must reference an existing publisher. The application reports malformed records, duplicate IDs, and missing references at startup. Restart the API to load changes.
 
-Use `YYYY-MM-DD` for the work's first publication date. Publisher and page count describe the edition selected for the entry. Add a bibliographic source here when adding a book.
+Use `YYYY-MM-DD` for life dates and first publication dates. Publisher and page count describe the edition selected for each book. Keep source URLs in the corresponding JSON records. For a film, `sourceBookId` identifies the principal corresponding book in the catalog, including the corresponding volume for each *Lord of the Rings* film.
 
-| Book | Edition represented | Source |
-| --- | --- | --- |
-| *The Silmarillion* | First UK edition, 1977 | [Chronological bibliography](https://forodrim.org/bibliography/tbchron.html) |
-| *The Hobbit* | First UK edition, first impression, 1937 | [Tolkien Library edition guide](https://tolkienlibrary.com/hobbit-editions) |
-| *The Fellowship of the Ring* | First UK edition, 1954 | [Chronological bibliography](https://forodrim.org/bibliography/tbchron.html) |
+*Unfinished Tales* uses the [Open British National Bibliography](https://obnb.uk/p10022495-unfinished-tales-of-numenor-and-middle-earth) for the first UK edition's pagination and the [Tolkien Books Database](https://books.digitaltolkien.com/first-published/) for the original publication day.

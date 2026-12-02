@@ -14,6 +14,7 @@ namespace MiddleEarthAPI.Data
     {
         private const string BooksFile = "books.json";
         private const string BookAuthorsFile = "bookAuthors.json";
+        private const string FilmsFile = "films.json";
         private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
         {
             RespectNullableAnnotations = true,
@@ -23,17 +24,20 @@ namespace MiddleEarthAPI.Data
         private readonly FrozenDictionary<int, AuthorRecord> _authors;
         private readonly FrozenDictionary<int, BookRecord> _books;
         private readonly FrozenDictionary<int, PublisherRecord> _publishers;
+        private readonly FrozenDictionary<int, Film> _films;
         private readonly ILookup<int, Contribution> _contributions;
 
         private JsonCatalog(
             FrozenDictionary<int, AuthorRecord> authors,
             FrozenDictionary<int, BookRecord> books,
             FrozenDictionary<int, PublisherRecord> publishers,
+            FrozenDictionary<int, Film> films,
             ILookup<int, Contribution> contributions)
         {
             _authors = authors;
             _books = books;
             _publishers = publishers;
+            _films = films;
             _contributions = contributions;
         }
 
@@ -44,10 +48,16 @@ namespace MiddleEarthAPI.Data
             var publishers = ReadIndex<PublisherRecord>(directory, "publishers.json", nameof(Publisher.PublisherId), publisher => publisher.PublisherId);
             var roles = ReadIndex<RoleRecord>(directory, "roles.json", nameof(RoleRecord.RoleId), role => role.RoleId);
             var bookAuthors = ReadIndex<BookAuthorRecord>(directory, BookAuthorsFile, nameof(BookAuthorRecord.BookAuthorId), link => link.BookAuthorId);
+            var films = ReadIndex<Film>(directory, FilmsFile, nameof(Film.FilmId), film => film.FilmId);
 
             foreach (var book in books.Values)
             {
                 Resolve(publishers, book.PublisherId, BooksFile, book.BookId, nameof(book.PublisherId));
+            }
+
+            foreach (var film in films.Values)
+            {
+                Resolve(books, film.SourceBookId, FilmsFile, film.FilmId, nameof(film.SourceBookId));
             }
 
             var contributions = bookAuthors.Values.OrderBy(link => link.BookAuthorId).ToLookup(
@@ -56,14 +66,22 @@ namespace MiddleEarthAPI.Data
                     Resolve(authors, link.AuthorId, BookAuthorsFile, link.BookAuthorId, nameof(link.AuthorId)).Name,
                     Resolve(roles, link.RoleId, BookAuthorsFile, link.BookAuthorId, nameof(link.RoleId)).AuthorRole));
 
-            return new JsonCatalog(authors, books, publishers, contributions);
+            return new JsonCatalog(authors, books, publishers, films, contributions);
         }
 
         public IReadOnlyList<Author> GetAuthors() => _authors.Values.OrderBy(author => author.AuthorId)
             .Select(author => new Author { AuthorId = author.AuthorId, Name = author.Name }).ToArray();
 
         public DetailedAuthor? GetAuthorById(int id) => _authors.TryGetValue(id, out var author)
-            ? new DetailedAuthor { AuthorId = author.AuthorId, Name = author.Name }
+            ? new DetailedAuthor
+            {
+                AuthorId = author.AuthorId,
+                Name = author.Name,
+                BirthDate = author.BirthDate,
+                DeathDate = author.DeathDate,
+                Biography = author.Biography,
+                SourceUrl = author.SourceUrl
+            }
             : null;
 
         public IReadOnlyList<Book> GetBooks() => _books.Values.OrderBy(book => book.BookId)
@@ -89,6 +107,8 @@ namespace MiddleEarthAPI.Data
                 OriginalReleaseDate = book.OriginalReleaseDate,
                 Pages = book.Pages,
                 Publisher = _publishers[book.PublisherId].Name,
+                Edition = book.Edition,
+                SourceUrl = book.SourceUrl,
                 Authors = _contributions[id].Select(author => new BookWriter { Name = author.Name, Role = author.Role }).ToArray()
             };
         }
@@ -99,6 +119,10 @@ namespace MiddleEarthAPI.Data
         public DetailedPublisher? GetPublisherById(int id) => _publishers.TryGetValue(id, out var publisher)
             ? new DetailedPublisher { PublisherId = publisher.PublisherId, Name = publisher.Name }
             : null;
+
+        public IReadOnlyList<Film> GetFilms() => _films.Values.OrderBy(film => film.FilmId).ToArray();
+
+        public Film? GetFilmById(int id) => _films.GetValueOrDefault(id);
 
         private static FrozenDictionary<int, T> ReadIndex<T>(
             string directory, string file, string idField, Func<T, int> getId) where T : class
@@ -144,8 +168,14 @@ namespace MiddleEarthAPI.Data
             return record;
         }
 
-        private sealed record AuthorRecord(int AuthorId, string Name);
-        private sealed record BookRecord(int BookId, string Name, DateTime OriginalReleaseDate, int Pages, int PublisherId);
+        private sealed record AuthorRecord(
+            int AuthorId, string Name, DateOnly? BirthDate = null, DateOnly? DeathDate = null,
+            string? Biography = null, string? SourceUrl = null);
+
+        private sealed record BookRecord(
+            int BookId, string Name, DateTime OriginalReleaseDate, int Pages, int PublisherId,
+            string? Edition = null, string? SourceUrl = null);
+
         private sealed record PublisherRecord(int PublisherId, string Name);
         private sealed record RoleRecord(int RoleId, string AuthorRole);
         private sealed record BookAuthorRecord(int BookAuthorId, int BookId, int AuthorId, int RoleId);

@@ -1,0 +1,50 @@
+[
+  {
+    "filmId": 1,
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "releaseYear": 2001,
+    "director": "Peter Jackson",
+    "sourceBookId": 4,
+    "sourceUrl": "https://catalog.afi.com/Catalog/MovieDetails/53926"
+  },
+  {
+    "filmId": 2,
+    "name": "The Lord of the Rings: The Two Towers",
+    "releaseYear": 2002,
+    "director": "Peter Jackson",
+    "sourceBookId": 5,
+    "sourceUrl": "https://catalog.afi.com/Catalog/MovieDetails/53999"
+  },
+  {
+    "filmId": 3,
+    "name": "The Lord of the Rings: The Return of the King",
+    "releaseYear": 2003,
+    "director": "Peter Jackson",
+    "sourceBookId": 6,
+    "sourceUrl": "https://catalog.afi.com/Catalog/MovieDetails/54279"
+  },
+  {
+    "filmId": 4,
+    "name": "The Hobbit: An Unexpected Journey",
+    "releaseYear": 2012,
+    "director": "Peter Jackson",
+    "sourceBookId": 3,
+    "sourceUrl": "https://www.nzfilm.co.nz/films/the-hobbit-trilogy"
+  },
+  {
+    "filmId": 5,
+    "name": "The Hobbit: The Desolation of Smaug",
+    "releaseYear": 2013,
+    "director": "Peter Jackson",
+    "sourceBookId": 3,
+    "sourceUrl": "https://www.nzfilm.co.nz/films/the-hobbit-trilogy"
+  },
+  {
+    "filmId": 6,
+    "name": "The Hobbit: The Battle of the Five Armies",
+    "releaseYear": 2014,
+    "director": "Peter Jackson",
+    "sourceBookId": 3,
+    "sourceUrl": "https://www.nzfilm.co.nz/films/the-hobbit-trilogy"
+  }
+]

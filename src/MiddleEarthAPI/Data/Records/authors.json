@@ -1,10 +1,26 @@
 [
   {
     "authorId": 1,
-    "name": "John Ronald Reuel (J.R.R.) Tolkien"
+    "name": "John Ronald Reuel (J.R.R.) Tolkien",
+    "birthDate": "1892-01-03",
+    "deathDate": "1973-09-02",
+    "biography": "English writer and philologist who taught at Oxford. He created the languages and stories of Middle-earth and wrote The Hobbit and The Lord of the Rings.",
+    "sourceUrl": "https://www.tolkienestate.com/life/biography/"
   },
   {
     "authorId": 2,
-    "name": "Christopher John Reuel Tolkien"
+    "name": "Christopher John Reuel Tolkien",
+    "birthDate": "1924-11-21",
+    "deathDate": "2020-01-16",
+    "biography": "Oxford scholar and the youngest son of J.R.R. Tolkien. As his father's literary executor, he edited The Silmarillion, Unfinished Tales, and the twelve-volume History of Middle-earth.",
+    "sourceUrl": "https://www.new.ox.ac.uk/sites/default/files/inline-files/New%20College%20Record%202020%20Low%20Res.pdf#page=118"
+  },
+  {
+    "authorId": 3,
+    "name": "Humphrey Carpenter",
+    "birthDate": "1946-04-29",
+    "deathDate": "2005-01-04",
+    "biography": "English biographer and broadcaster who wrote a biography of J.R.R. Tolkien and edited a selection of Tolkien's letters with help from Christopher Tolkien.",
+    "sourceUrl": "https://www.theguardian.com/news/2005/jan/05/guardianobituaries.booksobituaries"
   }
 ]
