@@ -33,6 +33,7 @@ namespace MiddleEarthAPI
         public void ConfigureServices(IServiceCollection services)
         {
             SwaggerDocumentInfoSetup(services);
+            services.AddAutoMapper(options => options.LicenseKey = Configuration["AutoMapper:LicenseKey"], typeof(Startup));
 
             services.AddControllers()
                 .AddJsonOptions(options =>
@@ -111,8 +112,6 @@ namespace MiddleEarthAPI
 
                 p.CustomSchemaIds(x => x.FullName);
             });
-
-            services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
         }
 
         private static void SwaggerSetup(IApplicationBuilder application)

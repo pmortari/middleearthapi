@@ -8,7 +8,7 @@ This project is not complete by now, but I plan to include more and more scenari
 
 ## Prerequisites
 
-.NET 7 SDK
+.NET 10 SDK
 
 ## What is included
 
