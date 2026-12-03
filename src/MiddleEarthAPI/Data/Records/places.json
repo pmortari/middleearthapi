@@ -488,5 +488,894 @@
     "filmIds": [
       3
     ]
+  },
+  {
+    "placeId": 38,
+    "name": "Dagorlad",
+    "description": "A plain north of Mordor where the Last Alliance defeated Sauron's army and opened the way into Mordor in the Second Age.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Dagorlad"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 39,
+    "name": "Barad-dûr",
+    "description": "Sauron's Dark Tower in Mordor. The Last Alliance besieged it at the end of the Second Age, and it later fell when the One Ring was destroyed.",
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 3: Mount Doom; Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Barad-d%C3%BBr"
+    },
+    "filmIds": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "placeId": 40,
+    "name": "Gladden Fields",
+    "description": "Marshes beside the Anduin near the mouth of the Gladden River. Isildur lost the Ring there while trying to escape an ambush, and Déagol found it many centuries later.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/Gladden_Fields"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "placeId": 41,
+    "name": "Bag End",
+    "description": "The hobbit-hole at the foot of the Hill in Hobbiton where Bilbo, Frodo, and later Sam and Rosie lived.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 1–2: A Long-expected Party; The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/Bag_End"
+    },
+    "filmIds": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "placeId": 42,
+    "name": "Hobbiton",
+    "description": "A village in the Westfarthing of the Shire, below the Hill where Bag End stood. Bilbo held his farewell party on the nearby Party Field.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 1: A Long-expected Party",
+      "url": "https://tolkiengateway.net/wiki/Hobbiton"
+    },
+    "filmIds": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "placeId": 43,
+    "name": "Bucklebury Ferry",
+    "description": "A crossing of the Brandywine between the eastern Shire and Buckland. Merry helped Frodo and his companions cross on their way to Crickhollow.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 5: A Conspiracy Unmasked",
+      "url": "https://tolkiengateway.net/wiki/Bucklebury_Ferry"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 44,
+    "name": "Crickhollow",
+    "description": "The secluded house in Buckland that Frodo acquired before leaving the Shire. Fredegar stayed there until the Black Riders came looking for Frodo.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 5 and 11: A Conspiracy Unmasked; A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Crickhollow"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 45,
+    "name": "Doors of Durin",
+    "description": "The western gate of Khazad-dûm, made by Narvi with an inscription drawn by Celebrimbor. The Fellowship entered Moria through it, beside the pool of the Watcher.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 4: A Journey in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Doors_of_Durin"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 46,
+    "name": "Chamber of Mazarbul",
+    "description": "A room in Moria that housed records of Balin's expedition. The Fellowship found Balin's tomb and the Book of Mazarbul there before Orcs attacked.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Chamber_of_Mazarbul"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 47,
+    "name": "Caras Galadhon",
+    "description": "The fortified settlement of Galadriel and Celeborn in Lothlórien, built among the great mallorn trees. The Fellowship stayed there after escaping Moria.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 7: The Mirror of Galadriel",
+      "url": "https://tolkiengateway.net/wiki/Caras_Galadhon"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 48,
+    "name": "Amon Dîn",
+    "description": "The easternmost of Gondor's beacon hills. Its fire was the first in a chain of signals stretching westward from near Minas Tirith.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Amon_D%C3%AEn"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 49,
+    "name": "Houses of Healing",
+    "description": "The infirmaries of Minas Tirith where Faramir, Éowyn, and Merry were treated after the battle on the Pelennor Fields.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 8: The Houses of Healing",
+      "url": "https://tolkiengateway.net/wiki/Houses_of_Healing"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 50,
+    "name": "Bywater",
+    "description": "A village near Hobbiton and home of the Cotton family. It was the site of a battle between the hobbits and Saruman's men after the War of the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 8: The Scouring of the Shire",
+      "url": "https://tolkiengateway.net/wiki/Bywater"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 51,
+    "name": "Fords of Isen",
+    "description": "Crossings of the River Isen on Rohan's western frontier. Saruman's forces fought the Rohirrim there, and Théodred fell in the first battle.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Fords_of_Isen"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 52,
+    "name": "Dol Baran",
+    "description": "A hill near Isengard where Gandalf and his companions camped. Pippin looked into the palantír there during the night.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 11: The Palantír",
+      "url": "https://tolkiengateway.net/wiki/Dol_Baran"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 53,
+    "name": "Barrow-downs",
+    "description": "Grassy hills east of the Old Forest, marked by ancient burial mounds. A Barrow-wight captured the hobbits there before Tom Bombadil came to their aid.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 8: Fog on the Barrow-downs",
+      "url": "https://tolkiengateway.net/wiki/Barrow-downs"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 54,
+    "name": "Redhorn Pass",
+    "description": "A high crossing of the Misty Mountains beneath Caradhras. Snow forced the Fellowship to turn back and seek the way through Moria.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 3: The Ring Goes South",
+      "url": "https://tolkiengateway.net/wiki/Redhorn_Pass"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 55,
+    "name": "Argonath",
+    "description": "Two great statues guarding the Anduin's approach to Nen Hithoel. In Tolkien's account, they depict Isildur and Anárion.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 9: The Great River",
+      "url": "https://tolkiengateway.net/wiki/Argonath"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 56,
+    "name": "Trollshaws",
+    "description": "Wooded hills between the rivers Hoarwell and Bruinen. The hobbits passed through on their way to Rivendell and found the stone trolls of Bilbo's story.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 12: Flight to the Ford",
+      "url": "https://tolkiengateway.net/wiki/Trollshaws"
+    },
+    "filmIds": [
+      4
+    ]
+  },
+  {
+    "placeId": 57,
+    "name": "Stone of Erech",
+    "description": "A great black stone set on a hill in southern Gondor by Isildur. Aragorn summoned the oathbreakers there after passing through the White Mountains.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 2: The Passing of the Grey Company",
+      "url": "https://tolkiengateway.net/wiki/Stone_of_Erech"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 58,
+    "name": "Pelargir",
+    "description": "A port on the lower Anduin. Aragorn captured the Corsair ships there before sailing upriver to relieve Minas Tirith.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 9: The Last Debate",
+      "url": "https://tolkiengateway.net/wiki/Pelargir"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 59,
+    "name": "Drúadan Forest",
+    "description": "Woodland in Anórien inhabited by the Drúedain. Théoden met Ghân-buri-Ghân there and accepted his help in avoiding the army on the main road.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 5: The Ride of the Rohirrim",
+      "url": "https://tolkiengateway.net/wiki/Dr%C3%BAadan_Forest"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 60,
+    "name": "Harlond",
+    "description": "A landing on the Anduin south of Minas Tirith. Aragorn's captured ships brought reinforcements there during the Battle of the Pelennor Fields.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Harlond_(Gondor)"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 61,
+    "name": "Field of Cormallen",
+    "description": "A field in North Ithilien where the armies of the West gathered after Sauron's defeat. Frodo and Sam were honoured there for their part in destroying the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 4: The Field of Cormallen",
+      "url": "https://tolkiengateway.net/wiki/Field_of_Cormallen"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 62,
+    "name": "Dale",
+    "description": "A town of Men below the Lonely Mountain, rebuilt under Bard after Smaug's death. The armies of King Brand and Dáin fought together there during the War of the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Dale"
+    },
+    "filmIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "placeId": 63,
+    "name": "Dol Guldur",
+    "description": "Sauron's stronghold in southern Mirkwood. The White Council attacked it in 2941, and Galadriel later brought down its walls after the War of the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Dol_Guldur"
+    },
+    "filmIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "placeId": 64,
+    "name": "Rauros",
+    "description": "The great falls where the Anduin pours out of Nen Hithoel. Boromir's companions sent his funeral boat downriver over the falls.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 1: The Departure of Boromir",
+      "url": "https://tolkiengateway.net/wiki/Rauros"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 65,
+    "name": "Parth Galen",
+    "description": "A grassy bank of the Anduin near Amon Hen. The Fellowship camped there before its company broke apart.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 10: The Breaking of the Fellowship",
+      "url": "https://tolkiengateway.net/wiki/Parth_Galen"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 66,
+    "name": "Doriath",
+    "description": "The woodland realm of Thingol and Melian in Beleriand. Beren first saw Lúthien dancing in the forest of Neldoreth within its borders.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Doriath"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 67,
+    "name": "Menegroth",
+    "description": "Thingol's underground seat in Doriath, known as the Thousand Caves. There the king demanded a Silmaril from Beren.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Menegroth"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 68,
+    "name": "Nargothrond",
+    "description": "Finrod Felagund's stronghold in caverns beside the River Narog. Beren came here to ask Finrod to honor his oath to Barahir.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Nargothrond"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 69,
+    "name": "Tol-in-Gaurhoth",
+    "description": "An island in the River Sirion that held an Elven fortress originally called Minas Tirith. Sauron took the fortress and later imprisoned Beren and Finrod there.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Tol-in-Gaurhoth"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 70,
+    "name": "Angband",
+    "description": "Morgoth's stronghold in northern Beleriand. Beren and Lúthien entered it to take a Silmaril from the Iron Crown.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Angband"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 71,
+    "name": "Mouths of Sirion",
+    "description": "The river mouths on the coast of Beleriand where survivors from Gondolin and Doriath took refuge. Eärendil and Elwing lived among them.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 24: Of the Voyage of Eärendil and the War of Wrath",
+      "url": "https://tolkiengateway.net/wiki/Mouths_of_Sirion"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 72,
+    "name": "Valinor",
+    "description": "The land of the Valar in Aman, west of the Great Sea. Eärendil came there to ask for aid against Morgoth.",
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 24: Of the Voyage of Eärendil and the War of Wrath",
+      "url": "https://tolkiengateway.net/wiki/Valinor"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 73,
+    "name": "Armenelos",
+    "description": "The capital of Númenor and the seat of its kings. The White Tree Nimloth grew in the royal court until Sauron persuaded Ar-Pharazôn to cut it down.",
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/Armenelos"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 74,
+    "name": "Andúnië",
+    "description": "A haven on the western coast of Númenor and the seat of Amandil's house, from which Elendil descended.",
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/And%C3%BAni%C3%AB"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 75,
+    "name": "Annúminas",
+    "description": "The first seat of the kings of Arnor, founded by Elendil on the shore of Lake Evendim.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Ann%C3%BAminas"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 76,
+    "name": "Eregion",
+    "description": "An Elven realm west of the Misty Mountains. Celebrimbor and the smiths of Eregion made the Rings of Power there.",
+    "source": {
+      "bookId": 1,
+      "section": "Of the Rings of Power and the Third Age",
+      "url": "https://tolkiengateway.net/wiki/Eregion"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 77,
+    "name": "Goblin-town",
+    "description": "A network of passages beneath the Misty Mountains ruled by the Great Goblin. Thorin's company was taken there after sheltering in a cave.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 4: Over Hill and Under Hill",
+      "url": "https://tolkiengateway.net/wiki/Goblin-town"
+    },
+    "filmIds": [
+      4,
+      7
+    ]
+  },
+  {
+    "placeId": 78,
+    "name": "Gollum's lake",
+    "description": "An underground lake beneath the Misty Mountains where Gollum lived on a small island. Bilbo reached its shore after becoming separated from the Dwarves.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 5: Riddles in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Gollum%27s_lake"
+    },
+    "filmIds": [
+      4,
+      7
+    ]
+  },
+  {
+    "placeId": 79,
+    "name": "Beorn's Hall",
+    "description": "Beorn's home between the Misty Mountains and Mirkwood. He gave Thorin's company lodging and helped it prepare for the journey through the forest.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 7: Queer Lodgings",
+      "url": "https://tolkiengateway.net/wiki/Queer_Lodgings"
+    },
+    "filmIds": [
+      5
+    ]
+  },
+  {
+    "placeId": 80,
+    "name": "Mirkwood",
+    "description": "The vast forest east of the Anduin once called Greenwood the Great. Thorin's company crossed it and was attacked by giant spiders.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 8: Flies and Spiders",
+      "url": "https://tolkiengateway.net/wiki/Mirkwood"
+    },
+    "filmIds": [
+      5,
+      7
+    ]
+  },
+  {
+    "placeId": 81,
+    "name": "Elvenking's Halls",
+    "description": "Thranduil's stronghold beside the Forest River in northern Mirkwood. The Dwarves were held there until Bilbo arranged their escape.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 9: Barrels Out of Bond",
+      "url": "https://tolkiengateway.net/wiki/Elvenking%27s_Halls"
+    },
+    "filmIds": [
+      5,
+      7
+    ]
+  },
+  {
+    "placeId": 82,
+    "name": "Forest River",
+    "description": "A river that flows east through northern Mirkwood into the Long Lake. The Elvenking's household sent empty barrels down it, giving Bilbo a way to free the Dwarves.",
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 9: Barrels Out of Bond",
+      "url": "https://tolkiengateway.net/wiki/Forest_River"
+    },
+    "filmIds": [
+      5,
+      7
+    ]
+  },
+  {
+    "placeId": 83,
+    "name": "Dimrill Dale",
+    "description": "The valley outside Moria's eastern gate, called Azanulbizar by the Dwarves. It was the site of the last battle of the War of the Dwarves and Orcs.",
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: Durin's Folk",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Azanulbizar"
+    },
+    "filmIds": [
+      4
+    ]
+  },
+  {
+    "placeId": 84,
+    "name": "Bagshot Row",
+    "description": "A row of hobbit-holes below Bag End. The Gamgee family lived at Number Three when Frodo left the Shire.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 1: A Long-expected Party",
+      "url": "https://tolkiengateway.net/wiki/Bagshot_Row"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 85,
+    "name": "The Green Dragon",
+    "description": "An inn in Bywater. Sam Gamgee and Ted Sandyman discussed reports of strange things beyond the Shire there in the spring of 3018.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/Green_Dragon"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "placeId": 86,
+    "name": "Woody End",
+    "description": "A wooded stretch of the Eastfarthing. Frodo, Sam, and Pippin found shelter there with Gildor's company during their first journey out of the Shire.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 3: Three is Company",
+      "url": "https://tolkiengateway.net/wiki/Woody_End"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 87,
+    "name": "Bamfurlong",
+    "description": "Farmer Maggot's farm in the Marish. He and his wife gave the hobbits supper before he drove them toward the Bucklebury Ferry.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 4: A Short Cut to Mushrooms",
+      "url": "https://tolkiengateway.net/wiki/Bamfurlong"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 88,
+    "name": "Brandy Hall",
+    "description": "The Brandybuck family home in Buck Hill near the Baranduin. The Master of Buckland lived there.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 5: A Conspiracy Unmasked",
+      "url": "https://tolkiengateway.net/wiki/Brandy_Hall"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 89,
+    "name": "West-gate of Bree",
+    "description": "The western entrance to Bree on the Great East Road. Harry Goatleaf was on duty when the hobbits arrived from the Shire.",
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 9: At the Sign of the Prancing Pony",
+      "url": "https://tolkiengateway.net/wiki/West-gate_of_Bree"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "placeId": 90,
+    "name": "Cerin Amroth",
+    "description": "A mound in Lothlórien where Amroth once dwelt. Haldir brought the Fellowship there, and it was also where Aragorn and Arwen pledged themselves to each other years earlier.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Cerin_Amroth"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 91,
+    "name": "Silverlode",
+    "description": "The river called Celebrant by the Elves. It ran east from the Misty Mountains through Lothlórien to the Anduin.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Silverlode"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 92,
+    "name": "The Tongue of Lórien",
+    "description": "The tip of the land between the Silverlode and the Anduin. Celeborn and Galadriel met the departing Fellowship at the landing-place there.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 8: Farewell to Lórien",
+      "url": "https://tolkiengateway.net/wiki/The_Tongue"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 93,
+    "name": "Wellinghall",
+    "description": "Treebeard's home beside a spring near the roots of the Misty Mountains. He brought Merry and Pippin there after meeting them in Fangorn.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 4: Treebeard",
+      "url": "https://tolkiengateway.net/wiki/Wellinghall"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 94,
+    "name": "Derndingle",
+    "description": "A dell in Fangorn Forest where the Ents held their Entmoot. Treebeard called an assembly there to discuss Saruman's threat.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 4: Treebeard",
+      "url": "https://tolkiengateway.net/wiki/Derndingle"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "placeId": 95,
+    "name": "Nan Curunír",
+    "description": "The valley at the southern end of the Misty Mountains that held Isengard. Its name means the Valley of Saruman.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 8: The Road to Isengard",
+      "url": "https://tolkiengateway.net/wiki/Nan_Curun%C3%ADr"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "placeId": 96,
+    "name": "Deeping-coomb",
+    "description": "The valley below Helm's Deep. The road to the Hornburg passed through it, and the rampart called Helm's Dike guarded its approach.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 7: Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Deeping-coomb"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "placeId": 97,
+    "name": "Deeping Wall",
+    "description": "The wall from the Hornburg to the cliffs on the far side of the gorge. The Deeping-stream ran through a culvert that Saruman's forces breached.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 7: Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Deeping_Wall"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "placeId": 98,
+    "name": "Blackroot Vale",
+    "description": "The valley of the River Morthond beneath the White Mountains. Duinhir brought its bowmen to Minas Tirith.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Blackroot_Vale"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 99,
+    "name": "Pinnath Gelin",
+    "description": "The Green Hills of western Gondor. Hirluin led their troops to the capital during the War of the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Pinnath_Gelin"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 100,
+    "name": "Lossarnach",
+    "description": "A fief in the valleys south of Minas Tirith. Forlong brought a company of its men to reinforce the city during the War of the Ring.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Lossarnach"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 101,
+    "name": "Anfalas",
+    "description": "A coastal fief of Gondor, also called the Langstrand. Its lord Golasgil brought a company from the coast to the defence of Minas Tirith.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Anfalas"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 102,
+    "name": "Rammas Echor",
+    "description": "The outer wall that enclosed the Pelennor Fields. Faramir's forces fell back to it after the loss of Osgiliath.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 4: The Siege of Gondor",
+      "url": "https://tolkiengateway.net/wiki/Rammas_Echor"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 103,
+    "name": "Rath Dínen",
+    "description": "The Silent Street in Minas Tirith, where the Houses of the Dead stood. Denethor had Faramir carried there during the siege.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 7: The Pyre of Denethor",
+      "url": "https://tolkiengateway.net/wiki/Rath_D%C3%ADnen"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 104,
+    "name": "Ringló Vale",
+    "description": "A valley in southern Gondor named for the River Ringló. Dervorin brought men from the vale to aid Minas Tirith.",
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Ringl%C3%B3_Vale"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 105,
+    "name": "Meduseld",
+    "description": "The Golden Hall at the top of Edoras and the seat of the kings of Rohan. Gandalf confronted Gríma Wormtongue there during the War of the Ring.",
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 6: The King of the Golden Hall",
+      "url": "https://tolkiengateway.net/wiki/Meduseld"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "placeId": 106,
+    "name": "Cross-roads of the Fallen King",
+    "description": "The junction in Ithilien where the road to Minas Morgul crossed the north-south road. A damaged statue of a king of Gondor stood nearby.",
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 7: Journey to the Cross-roads",
+      "url": "https://tolkiengateway.net/wiki/Cross-roads"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 107,
+    "name": "Stairs of Cirith Ungol",
+    "description": "Two steep flights of steps above the Morgul Vale. Gollum led Frodo and Sam up the stairs toward Shelob's lair.",
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 8: The Stairs of Cirith Ungol",
+      "url": "https://tolkiengateway.net/wiki/Stairs_of_Cirith_Ungol"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "placeId": 108,
+    "name": "Morgai",
+    "description": "A ridge inside the western mountain range of Mordor, above the plain of Gorgoroth. Frodo and Sam travelled along it after leaving the Tower of Cirith Ungol.",
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 2: The Land of Shadow",
+      "url": "https://tolkiengateway.net/wiki/Morgai"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 109,
+    "name": "Mindolluin",
+    "description": "The eastern peak of the White Mountains, rising above Minas Tirith. Aragorn found a sapling of the White Tree on its slopes with Gandalf's help.",
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 5: The Steward and the King",
+      "url": "https://tolkiengateway.net/wiki/Mindolluin"
+    },
+    "filmIds": []
+  },
+  {
+    "placeId": 110,
+    "name": "Nimrodel",
+    "description": "A stream of Lothlórien named for the Elf-maid Nimrodel. The Fellowship crossed it and met Haldir and his brothers in the woods nearby.",
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Nimrodel_(river)"
+    },
+    "filmIds": []
   }
 ]

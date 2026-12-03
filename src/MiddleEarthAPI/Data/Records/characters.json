@@ -800,5 +800,1064 @@
     "filmIds": [
       3
     ]
+  },
+  {
+    "characterId": 57,
+    "name": "Gil-galad",
+    "description": "High King of the Noldor in Middle-earth at the end of the Second Age. He led the Elves of the Last Alliance alongside Elendil and died in their fight with Sauron.",
+    "placeId": 38,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 2: The Council of Elrond",
+      "url": "https://tolkiengateway.net/wiki/Gil-galad"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 58,
+    "name": "Anárion",
+    "description": "Younger son of Elendil and joint ruler of Gondor with Isildur. He defended Gondor against Sauron's forces and was killed during the siege of Barad-dûr.",
+    "placeId": 39,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/An%C3%A1rion"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 59,
+    "name": "Déagol",
+    "description": "A Stoor-hobbit who found the One Ring in the Anduin while fishing with Sméagol. Sméagol killed him to take it.",
+    "placeId": 40,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/D%C3%A9agol"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 60,
+    "name": "Farmer Maggot",
+    "description": "A farmer of the Marish who turned a Black Rider away, gave Frodo and his companions supper, and drove them towards the Bucklebury Ferry.",
+    "placeId": 43,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 4–5: A Short Cut to Mushrooms; A Conspiracy Unmasked",
+      "url": "https://tolkiengateway.net/wiki/Farmer_Maggot"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 61,
+    "name": "Fredegar Bolger",
+    "description": "Known as Fatty, he stayed in Crickhollow to give the impression that Frodo still lived there. He escaped when Black Riders came to the house and alerted Buckland.",
+    "placeId": 44,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 5 and 11: A Conspiracy Unmasked; A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Fredegar_Bolger"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 62,
+    "name": "Rosie Cotton",
+    "description": "A Shire-hobbit of the Cotton family of Bywater. After the War of the Ring she married Samwise Gamgee, and they settled at Bag End.",
+    "placeId": 50,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 9: The Grey Havens",
+      "url": "https://tolkiengateway.net/wiki/Rosie_Cotton"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "characterId": 63,
+    "name": "Lobelia Sackville-Baggins",
+    "description": "After Frodo sold Bag End, Lobelia moved into the house. Saruman's men imprisoned her, and after her release she returned Bag End to Frodo.",
+    "placeId": 41,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 8: The Scouring of the Shire",
+      "url": "https://tolkiengateway.net/wiki/Lobelia_Sackville-Baggins"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 64,
+    "name": "Lotho Sackville-Baggins",
+    "description": "Son of Lobelia and Otho. He took control of the Shire's trade and installed himself as Chief, until Saruman and his men took over.",
+    "placeId": 41,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 8: The Scouring of the Shire",
+      "url": "https://tolkiengateway.net/wiki/Lotho_Sackville-Baggins"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 65,
+    "name": "Balin",
+    "description": "One of Thorin's companions on the quest to Erebor, and later leader of the expedition to reclaim Moria. The Fellowship found his tomb in the Chamber of Mazarbul.",
+    "placeId": 46,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Balin"
+    },
+    "filmIds": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 66,
+    "name": "Watcher in the Water",
+    "description": "A many-armed creature in the pool outside Moria's west gate. It tried to seize Frodo and blocked the entrance after the Fellowship fled inside.",
+    "placeId": 45,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 4: A Journey in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Watcher_in_the_Water"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 67,
+    "name": "Celeborn",
+    "description": "Lord of Lothlórien alongside Galadriel. At Caras Galadhon he received the Fellowship and later helped equip it for the journey down the Anduin.",
+    "placeId": 47,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapters 7–8: The Mirror of Galadriel; Farewell to Lórien",
+      "url": "https://tolkiengateway.net/wiki/Celeborn"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 68,
+    "name": "Haldir",
+    "description": "An Elf of Lothlórien who met the Fellowship near the borders of the woodland and guided it towards Caras Galadhon.",
+    "placeId": 12,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Haldir_(Lothl%C3%B3rien)"
+    },
+    "filmIds": [
+      1,
+      2
+    ]
+  },
+  {
+    "characterId": 69,
+    "name": "Shadowfax",
+    "description": "A horse of the Mearas that bore Gandalf to Edoras and later carried him and Pippin to Minas Tirith.",
+    "placeId": 1,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapters 5 and 11: The White Rider; The Palantír",
+      "url": "https://tolkiengateway.net/wiki/Shadowfax"
+    },
+    "filmIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "characterId": 70,
+    "name": "Ioreth",
+    "description": "A woman who served in the Houses of Healing. Her recollection of the healing hands of a king helped prompt Gandalf to seek Aragorn's aid.",
+    "placeId": 49,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 8: The Houses of Healing",
+      "url": "https://tolkiengateway.net/wiki/Ioreth"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 71,
+    "name": "Mouth of Sauron",
+    "description": "Sauron's emissary at the Black Gate. He showed the Captains of the West items taken from Frodo and used them to threaten the company.",
+    "placeId": 19,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 10: The Black Gate Opens",
+      "url": "https://tolkiengateway.net/wiki/Mouth_of_Sauron"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 72,
+    "name": "Bill the Pony",
+    "description": "A pony bought from Bill Ferny in Bree. Sam cared for him on the road to Rivendell and let him go when the Fellowship entered Moria.",
+    "placeId": 45,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 11: A Knife in the Dark; Book II, Chapter 4: A Journey in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Bill_the_Pony"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 73,
+    "name": "Bill Ferny",
+    "description": "A man of Bree who associated with suspicious travellers. The hobbits bought a pony from him after their own mounts disappeared.",
+    "placeId": 24,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapters 10–11: Strider; A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Bill_Ferny"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 74,
+    "name": "Barrow-wight of the Great Barrow",
+    "description": "A spirit that captured Frodo and his companions in the Barrow-downs. Frodo called for Tom Bombadil, who broke into the barrow and drove the spirit away.",
+    "placeId": 53,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 8: Fog on the Barrow-downs",
+      "url": "https://tolkiengateway.net/wiki/Barrow-wights"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 75,
+    "name": "Glóin",
+    "description": "One of Thorin's companions and the father of Gimli. At the Council of Elrond he reported that a messenger from Mordor had come to Erebor seeking news of Bilbo and the Ring.",
+    "placeId": 10,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 2: The Council of Elrond",
+      "url": "https://tolkiengateway.net/wiki/Gl%C3%B3in"
+    },
+    "filmIds": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 76,
+    "name": "Círdan",
+    "description": "The Elf known as the Shipwright, who governed the Grey Havens. He welcomed the Ring-bearers before their ship departed for the West.",
+    "placeId": 20,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 9: The Grey Havens",
+      "url": "https://tolkiengateway.net/wiki/C%C3%ADrdan"
+    },
+    "filmIds": [
+      1,
+      3
+    ]
+  },
+  {
+    "characterId": 77,
+    "name": "Radagast",
+    "description": "A Wizard who brought Saruman's summons to Gandalf near Bree. At Gandalf's request, he asked birds and beasts to relay news to Isengard.",
+    "placeId": 24,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 2: The Council of Elrond",
+      "url": "https://tolkiengateway.net/wiki/Radagast"
+    },
+    "filmIds": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 78,
+    "name": "Quickbeam",
+    "description": "An Ent of Fangorn who kept Merry and Pippin company during the Entmoot. He had already decided to oppose Saruman before the meeting ended.",
+    "placeId": 14,
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 4: Treebeard",
+      "url": "https://tolkiengateway.net/wiki/Quickbeam"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 79,
+    "name": "Halbarad",
+    "description": "A Ranger of the North who brought the Grey Company to Aragorn. He carried the banner that Arwen had made for Aragorn and died in the Battle of the Pelennor Fields.",
+    "placeId": 52,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 2: The Passing of the Grey Company",
+      "url": "https://tolkiengateway.net/wiki/Halbarad"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 80,
+    "name": "Elladan",
+    "description": "One of Elrond's twin sons. He rode south with the Grey Company and accompanied Aragorn through the Paths of the Dead.",
+    "placeId": 52,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 2: The Passing of the Grey Company",
+      "url": "https://tolkiengateway.net/wiki/Elladan"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 81,
+    "name": "Elrohir",
+    "description": "One of Elrond's twin sons. He joined Aragorn with the Grey Company and conveyed Elrond's reminder that Aragorn could take the Paths of the Dead.",
+    "placeId": 52,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 2: The Passing of the Grey Company",
+      "url": "https://tolkiengateway.net/wiki/Elrohir"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 82,
+    "name": "Ghân-buri-Ghân",
+    "description": "A leader of the Drúedain who offered to guide Théoden's riders through the Stonewain Valley so they could reach Gondor without meeting the troops blocking the main road.",
+    "placeId": 59,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 5: The Ride of the Rohirrim",
+      "url": "https://tolkiengateway.net/wiki/Gh%C3%A2n-buri-Gh%C3%A2n"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 83,
+    "name": "Gothmog, Lieutenant of Morgul",
+    "description": "The lieutenant who committed Mordor's reserves to the fighting after the Witch-king fell at the Pelennor Fields.",
+    "placeId": 17,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Gothmog_(Lieutenant_of_Morgul)"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 84,
+    "name": "Grimbold",
+    "description": "A captain of Rohan who fought beside Théodred at the Fords of Isen and led part of the Westfold force in the second battle there.",
+    "placeId": 51,
+    "source": {
+      "bookId": 7,
+      "section": "Part Three: The Battles of the Fords of Isen",
+      "url": "https://tolkiengateway.net/wiki/Grimbold"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "characterId": 85,
+    "name": "Elfhelm",
+    "description": "A commander of riders from Edoras who fought at the Fords of Isen and later rode with Théoden to the relief of Gondor.",
+    "placeId": 51,
+    "source": {
+      "bookId": 7,
+      "section": "Part Three: The Battles of the Fords of Isen",
+      "url": "https://tolkiengateway.net/wiki/Elfhelm"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 86,
+    "name": "Dáin II Ironfoot",
+    "description": "A Dwarf-lord of the Iron Hills who succeeded Thorin as King under the Mountain. He fell defending King Brand during the Battle of Dale.",
+    "placeId": 6,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/D%C3%A1in_Ironfoot"
+    },
+    "filmIds": [
+      6
+    ]
+  },
+  {
+    "characterId": 87,
+    "name": "Brand",
+    "description": "King of Dale and grandson of Bard the Bowman. He fell outside Erebor while fighting beside Dáin against the Easterlings.",
+    "placeId": 62,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Brand"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 88,
+    "name": "Farmer Cotton",
+    "description": "Rosie's father, Tolman Cotton, who rallied neighbours to help the returning hobbits. He drew Saruman's men into an ambush at Bywater.",
+    "placeId": 50,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 8: The Scouring of the Shire",
+      "url": "https://tolkiengateway.net/wiki/Tom_Cotton_Senior"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 89,
+    "name": "Cave-troll of Moria",
+    "description": "A cave-troll attacked the doorway of the Chamber of Mazarbul while Orcs pressed the Fellowship. Frodo wounded its foot with Sting.",
+    "placeId": 46,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Cave-trolls"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 90,
+    "name": "Beren",
+    "description": "A mortal of the House of Bëor and the son of Barahir. He vowed to bring Thingol a Silmaril and recovered one from Morgoth's crown with Lúthien's help.",
+    "placeId": 66,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Beren"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 91,
+    "name": "Lúthien",
+    "description": "The daughter of Thingol and Melian. She rescued Beren from Sauron's fortress and put Morgoth's court to sleep so Beren could take a Silmaril.",
+    "placeId": 66,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/L%C3%BAthien"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 92,
+    "name": "Thingol",
+    "description": "The king of Doriath and father of Lúthien. He required Beren to bring him a Silmaril before he would consent to their marriage.",
+    "placeId": 67,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Thingol"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 93,
+    "name": "Melian",
+    "description": "A Maia and queen of Doriath. She protected the realm with a barrier of enchantment known as the Girdle of Melian.",
+    "placeId": 66,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Melian"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 94,
+    "name": "Morgoth",
+    "description": "Formerly called Melkor, Morgoth ruled from Angband. He set the stolen Silmarils in his iron crown, from which Beren cut one free.",
+    "placeId": 70,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Morgoth"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 95,
+    "name": "Finrod Felagund",
+    "description": "The king of Nargothrond who took up Beren's cause to honor an oath to Barahir. He died defending Beren from a werewolf in Sauron's dungeon.",
+    "placeId": 68,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Finrod"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 96,
+    "name": "Huan",
+    "description": "A hound from Valinor who helped Lúthien rescue Beren from Tol-in-Gaurhoth. He later died of wounds suffered while fighting Carcharoth.",
+    "placeId": 66,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Huan"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 97,
+    "name": "Carcharoth",
+    "description": "A wolf raised by Morgoth to guard the gates of Angband. He bit off Beren's hand and swallowed the Silmaril it held.",
+    "placeId": 70,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Carcharoth"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 98,
+    "name": "Maeglin",
+    "description": "The son of Aredhel and Eöl and the nephew of Turgon. After his capture, he revealed Gondolin's location to Morgoth.",
+    "placeId": 4,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 23: Of Tuor and the Fall of Gondolin",
+      "url": "https://tolkiengateway.net/wiki/Maeglin"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 99,
+    "name": "Turgon",
+    "description": "The founder and king of Gondolin. He remained in his city during Morgoth's assault and died when the tower of the king fell.",
+    "placeId": 4,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 23: Of Tuor and the Fall of Gondolin",
+      "url": "https://tolkiengateway.net/wiki/Turgon"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 100,
+    "name": "Eärendil",
+    "description": "The son of Tuor and Idril and the father of Elrond and Elros. He sailed west and sought the Valar's aid against Morgoth.",
+    "placeId": 71,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 24: Of the Voyage of Eärendil and the War of Wrath",
+      "url": "https://tolkiengateway.net/wiki/E%C3%A4rendil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 101,
+    "name": "Elwing",
+    "description": "The wife of Eärendil and mother of Elrond and Elros. She escaped the attack on the Havens of Sirion with the Silmaril and brought it to Eärendil aboard his ship.",
+    "placeId": 71,
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 24: Of the Voyage of Eärendil and the War of Wrath",
+      "url": "https://tolkiengateway.net/wiki/Elwing"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 102,
+    "name": "Beorn",
+    "description": "A skin-changer who could take the form of a bear. He sheltered Thorin's company, supplied it for the road to Mirkwood, and later fought at Erebor.",
+    "placeId": 79,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 7: Queer Lodgings",
+      "url": "https://tolkiengateway.net/wiki/Beorn"
+    },
+    "filmIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 103,
+    "name": "Azog",
+    "description": "An Orc who killed Thrór in Moria. Dáin Ironfoot later killed him at the Battle of Azanulbizar.",
+    "placeId": 83,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: Durin's Folk",
+      "url": "https://tolkiengateway.net/wiki/Azog"
+    },
+    "filmIds": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "characterId": 104,
+    "name": "Bolg",
+    "description": "The son of Azog who led the Goblins at the Battle of Five Armies. Beorn killed him during the battle.",
+    "placeId": 6,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 18: The Return Journey",
+      "url": "https://tolkiengateway.net/wiki/Bolg"
+    },
+    "filmIds": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "characterId": 105,
+    "name": "Fíli",
+    "description": "A nephew of Thorin and the brother of Kíli. Both brothers joined the quest for Erebor and died defending Thorin at the Battle of Five Armies.",
+    "placeId": 6,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 18: The Return Journey",
+      "url": "https://tolkiengateway.net/wiki/F%C3%ADli"
+    },
+    "filmIds": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "characterId": 106,
+    "name": "Kíli",
+    "description": "A nephew of Thorin and the brother of Fíli. Both brothers joined the quest for Erebor and died defending Thorin at the Battle of Five Armies.",
+    "placeId": 6,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 18: The Return Journey",
+      "url": "https://tolkiengateway.net/wiki/K%C3%ADli"
+    },
+    "filmIds": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "characterId": 107,
+    "name": "Great Goblin",
+    "description": "The ruler of Goblin-town under the Misty Mountains. He held Thorin's company captive until Gandalf killed him and freed the prisoners.",
+    "placeId": 77,
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 4: Over Hill and Under Hill",
+      "url": "https://tolkiengateway.net/wiki/Great_Goblin"
+    },
+    "filmIds": [
+      4,
+      7
+    ]
+  },
+  {
+    "characterId": 108,
+    "name": "Amandil",
+    "description": "The last Lord of Andúnië and the father of Elendil. He sailed west to ask the Valar for mercy on behalf of the Faithful and was never heard from again.",
+    "placeId": 74,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/Amandil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 109,
+    "name": "Tar-Míriel",
+    "description": "The daughter and rightful heir of Tar-Palantir. Ar-Pharazôn married her against Númenórean law and seized the throne. She died in the Downfall.",
+    "placeId": 73,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/Tar-M%C3%ADriel"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 110,
+    "name": "Elros",
+    "description": "The twin brother of Elrond and son of Eärendil and Elwing. He chose a mortal life and became the first king of Númenor under the name Tar-Minyatur.",
+    "placeId": 5,
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/Elros"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 111,
+    "name": "Celebrimbor",
+    "description": "An Elven smith of Eregion who made the Three Rings without Sauron's participation. The Three were hidden after Sauron revealed his design by putting on the One.",
+    "placeId": 76,
+    "source": {
+      "bookId": 1,
+      "section": "Of the Rings of Power and the Third Age",
+      "url": "https://tolkiengateway.net/wiki/Celebrimbor"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 112,
+    "name": "Thranduil",
+    "description": "The Elvenking of northern Mirkwood and the father of Legolas. He held Thorin and the other Dwarves prisoner until Bilbo helped them escape.",
+    "placeId": 81,
+    "source": {
+      "bookId": 3,
+      "section": "Chapters 8–9: Flies and Spiders; Barrels Out of Bond",
+      "url": "https://tolkiengateway.net/wiki/Thranduil"
+    },
+    "filmIds": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "characterId": 113,
+    "name": "Hamfast Gamgee",
+    "description": "Sam's father, known in Hobbiton as the Gaffer. He tended the garden at Bag End before Sam took over the work.",
+    "placeId": 84,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 1: A Long-expected Party",
+      "url": "https://tolkiengateway.net/wiki/Hamfast_Gamgee"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 114,
+    "name": "Ted Sandyman",
+    "description": "The miller's son in Hobbiton. At the Green Dragon he mocked Sam's account of a walking tree and the other strange reports reaching the Shire.",
+    "placeId": 85,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/Ted_Sandyman"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 115,
+    "name": "Gildor Inglorion",
+    "description": "An Elf who met Frodo, Sam, and Pippin in the Woody End. He gave them shelter for the night and warned Frodo against travelling alone.",
+    "placeId": 86,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 3: Three is Company",
+      "url": "https://tolkiengateway.net/wiki/Gildor_Inglorion"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 116,
+    "name": "Mrs. Maggot",
+    "description": "Farmer Maggot's wife. She welcomed the travellers to Bamfurlong and sent them away with a basket of mushrooms for Frodo.",
+    "placeId": 87,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 4: A Short Cut to Mushrooms",
+      "url": "https://tolkiengateway.net/wiki/Mrs._Maggot"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 117,
+    "name": "Saradoc Brandybuck",
+    "description": "Merry's father and the Master of Buckland during the War of the Ring. He lived at Brandy Hall with his wife Esmeralda Took.",
+    "placeId": 88,
+    "source": {
+      "bookId": 6,
+      "section": "Appendix C: Brandybuck of Buckland",
+      "url": "https://tolkiengateway.net/wiki/Saradoc_Brandybuck"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 118,
+    "name": "Harry Goatleaf",
+    "description": "The keeper of Bree's West-gate. He questioned the four hobbits before admitting them on the night they first came to Bree.",
+    "placeId": 89,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 9: At the Sign of the Prancing Pony",
+      "url": "https://tolkiengateway.net/wiki/Harry_Goatleaf"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 119,
+    "name": "Lindir",
+    "description": "An Elf of Rivendell who listened to Bilbo recite his poem about Eärendil in the Hall of Fire and asked to hear it again.",
+    "placeId": 10,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 1: Many Meetings",
+      "url": "https://tolkiengateway.net/wiki/Lindir"
+    },
+    "filmIds": [
+      4
+    ]
+  },
+  {
+    "characterId": 120,
+    "name": "Orophin",
+    "description": "A Silvan Elf and brother of Haldir and Rúmil. After the Fellowship arrived in Lórien, he went to warn his people about Orcs moving through the woods.",
+    "placeId": 12,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Orophin"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 121,
+    "name": "Rúmil of Lórien",
+    "description": "A Silvan Elf who kept watch with his brothers Haldir and Orophin near the Nimrodel and helped receive the Fellowship at the border of Lórien.",
+    "placeId": 12,
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/R%C3%BAmil_of_L%C3%B3rien"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "characterId": 122,
+    "name": "Gléowine",
+    "description": "Théoden's minstrel. He composed a lament that the Riders of Rohan sang as they rode around the king's burial mound.",
+    "placeId": 2,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 6: Many Partings",
+      "url": "https://tolkiengateway.net/wiki/Gl%C3%A9owine"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 123,
+    "name": "Déorwine",
+    "description": "The chief of Théoden's household knights. He was among the king's Riders who fell at the Pelennor Fields.",
+    "placeId": 17,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/D%C3%A9orwine"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 124,
+    "name": "Derufin",
+    "description": "One of Duinhir's sons. He came from the Blackroot Vale with his brother Duilin and was trampled by mûmakil during the Battle of the Pelennor Fields.",
+    "placeId": 98,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Derufin"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 125,
+    "name": "Duilin",
+    "description": "One of Duinhir's sons and an archer from the Blackroot Vale. He and his brother Derufin died trying to bring down the mûmakil at the Pelennor Fields.",
+    "placeId": 98,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Duilin_of_Blackroot_Vale"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 126,
+    "name": "Duinhir",
+    "description": "The lord of the Blackroot Vale. He brought five hundred bowmen to the defence of Minas Tirith, accompanied by his sons Duilin and Derufin.",
+    "placeId": 98,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Duinhir"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 127,
+    "name": "Hirluin the Fair",
+    "description": "A lord of the Green Hills who led three hundred men of Pinnath Gelin to Minas Tirith. He died fighting at the Pelennor Fields.",
+    "placeId": 99,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Hirluin"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 128,
+    "name": "Forlong the Fat",
+    "description": "The lord of Lossarnach. He brought two hundred men armed with battle-axes to Minas Tirith and later fell on the Pelennor Fields.",
+    "placeId": 100,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Forlong"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 129,
+    "name": "Golasgil",
+    "description": "The lord of Anfalas. He led a company from that coastal fief to Minas Tirith, including hunters and herdsmen as well as his household troops.",
+    "placeId": 101,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Golasgil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 130,
+    "name": "Ingold",
+    "description": "An officer of Gondor on duty at the northern entrance through the Rammas Echor. He let Gandalf and Pippin pass as they approached Minas Tirith.",
+    "placeId": 102,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Ingold"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 131,
+    "name": "Bergil",
+    "description": "The ten-year-old son of Beregond. He showed Pippin to the gate of Minas Tirith, where they watched the companies from the southern fiefs arrive.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Bergil"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 132,
+    "name": "Húrin the Tall",
+    "description": "The Warden of the Keys of Minas Tirith. He served during the siege and stood behind Faramir at Aragorn's coronation.",
+    "placeId": 16,
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 5: The Steward and the King",
+      "url": "https://tolkiengateway.net/wiki/Hurin_the_tall"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 133,
+    "name": "Anborn",
+    "description": "A Ranger of Ithilien under Faramir. He watched Gollum fishing in the Forbidden Pool and guided Frodo down to the water to bring him in.",
+    "placeId": 32,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 6: The Forbidden Pool",
+      "url": "https://tolkiengateway.net/wiki/Anborn"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 134,
+    "name": "Mablung of Ithilien",
+    "description": "A Ranger of Gondor who guarded Frodo and Sam with Damrod while Faramir's company ambushed a force from Harad.",
+    "placeId": 21,
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 4: Of Herbs and Stewed Rabbit",
+      "url": "https://tolkiengateway.net/wiki/Mablung_of_Ithilien"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 135,
+    "name": "Dervorin",
+    "description": "The son of the lord of the Ringló Vale. He led three hundred foot soldiers from the vale to defend Minas Tirith.",
+    "placeId": 104,
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Dervorin"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 136,
+    "name": "Nob",
+    "description": "A hobbit who worked for Barliman Butterbur at the Prancing Pony. He watched for Merry and helped prepare the rooms so the travellers could spend the night elsewhere in the inn.",
+    "placeId": 25,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 10: Strider",
+      "url": "https://tolkiengateway.net/wiki/Nob"
+    },
+    "filmIds": []
+  },
+  {
+    "characterId": 137,
+    "name": "Bob",
+    "description": "One of Barliman Butterbur's staff at the Prancing Pony. After the travellers' ponies disappeared, he located the only animal then available for sale in Bree.",
+    "placeId": 25,
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 11: A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Bob"
+    },
+    "filmIds": []
   }
 ]

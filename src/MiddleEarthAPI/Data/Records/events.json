@@ -50,7 +50,10 @@
     "placeId": 4,
     "characterIds": [
       5,
-      6
+      6,
+      98,
+      99,
+      100
     ],
     "source": {
       "bookId": 12,
@@ -70,7 +73,8 @@
       7,
       8,
       9,
-      17
+      17,
+      109
     ],
     "source": {
       "bookId": 1,
@@ -96,7 +100,8 @@
       "url": "https://www.encyclopedia-of-arda.com/m/menofthelake.php"
     },
     "filmIds": [
-      6
+      6,
+      7
     ]
   },
   {
@@ -109,7 +114,13 @@
     "characterIds": [
       10,
       11,
-      13
+      13,
+      86,
+      102,
+      104,
+      105,
+      106,
+      112
     ],
     "source": {
       "bookId": 3,
@@ -117,7 +128,8 @@
       "url": "https://www.encyclopedia-of-arda.com/b/battleoffivearmies.html"
     },
     "filmIds": [
-      6
+      6,
+      7
     ]
   },
   {
@@ -305,7 +317,9 @@
     "characterIds": [
       14,
       15,
-      33
+      33,
+      54,
+      134
     ],
     "source": {
       "bookId": 5,
@@ -351,7 +365,16 @@
       27,
       28,
       29,
-      35
+      35,
+      79,
+      83,
+      84,
+      85,
+      123,
+      124,
+      125,
+      127,
+      128
     ],
     "source": {
       "bookId": 6,
@@ -401,7 +424,8 @@
       19,
       24,
       25,
-      26
+      26,
+      76
     ],
     "source": {
       "bookId": 6,
@@ -603,7 +627,8 @@
       14,
       15,
       16,
-      33
+      33,
+      133
     ],
     "source": {
       "bookId": 5,
@@ -736,7 +761,8 @@
       14,
       20,
       24,
-      33
+      33,
+      132
     ],
     "source": {
       "bookId": 6,
@@ -766,6 +792,1681 @@
       "bookId": 6,
       "section": "Book VI, Chapter 8: The Scouring of the Shire",
       "url": "https://tolkiengateway.net/wiki/Scouring_of_the_Shire"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 35,
+    "name": "Battle of Dagorlad",
+    "description": "The Last Alliance defeated Sauron's army on the plain before Mordor. The victory allowed the alliance to march into Mordor and begin the siege of Barad-dûr.",
+    "age": "Second Age",
+    "startYear": 3434,
+    "placeId": 38,
+    "characterIds": [
+      7,
+      57
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Dagorlad"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 36,
+    "name": "Defeat of Sauron by the Last Alliance",
+    "description": "At the end of the siege of Barad-dûr, Gil-galad and Elendil overthrew Sauron and died in the struggle. Isildur then cut the One Ring from Sauron's hand.",
+    "age": "Second Age",
+    "startYear": 3441,
+    "placeId": 9,
+    "characterIds": [
+      7,
+      8,
+      17,
+      25,
+      57
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Second_Age_3441"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 37,
+    "name": "Disaster of the Gladden Fields",
+    "description": "Orcs ambushed Isildur's company. Isildur tried to escape across the Anduin using the Ring, but it slipped from his finger and he was killed by Orc archers.",
+    "age": "Third Age",
+    "startYear": 2,
+    "placeId": 40,
+    "characterIds": [
+      8
+    ],
+    "source": {
+      "bookId": 7,
+      "section": "Part Three: The Disaster of the Gladden Fields",
+      "url": "https://tolkiengateway.net/wiki/Disaster_of_the_Gladden_Fields"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 38,
+    "name": "Déagol finds the One Ring",
+    "description": "Around the year 2463, Déagol found the Ring while fishing in the Anduin. When he refused to give it to Sméagol, Sméagol killed him and kept it.",
+    "age": "Third Age",
+    "placeId": 40,
+    "characterIds": [
+      16,
+      59
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/D%C3%A9agol"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 39,
+    "name": "Bilbo's farewell party",
+    "description": "Bilbo celebrated his eleventy-first birthday near Bag End and used the Ring to disappear after his speech. He left the Ring to Frodo before departing from the Shire.",
+    "age": "Third Age",
+    "startYear": 3001,
+    "placeId": 42,
+    "characterIds": [
+      10,
+      14,
+      24
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 1: A Long-expected Party",
+      "url": "https://tolkiengateway.net/wiki/A_Long-expected_Party"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 40,
+    "name": "Crossing the Bucklebury Ferry",
+    "description": "Merry met Frodo, Sam, and Pippin near the ferry and took them across the Brandywine into Buckland.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 43,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 5: A Conspiracy Unmasked",
+      "url": "https://tolkiengateway.net/wiki/Bucklebury_Ferry"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 41,
+    "name": "Attack on Crickhollow",
+    "description": "Black Riders came to the house where they believed Frodo was staying. Fredegar escaped and raised the alarm in Buckland.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 44,
+    "characterIds": [
+      61
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 11: A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/A_Knife_in_the_Dark"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 42,
+    "name": "The Fellowship enters the Doors of Durin",
+    "description": "Gandalf worked out the password to the west gate of Moria. The Watcher reached for Frodo, and once the company escaped inside, the creature pulled the doors shut.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 45,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      66
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 4: A Journey in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Doors_of_Durin"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 43,
+    "name": "Ambush in the Chamber of Mazarbul",
+    "description": "The Fellowship found Balin's tomb and read part of the record of his colony. Orcs attacked the chamber, and the company escaped through the far door.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 46,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      89
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 5: The Bridge of Khazad-dûm",
+      "url": "https://tolkiengateway.net/wiki/Chamber_of_Mazarbul"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 44,
+    "name": "Frodo and Sam look into Galadriel's Mirror",
+    "description": "Galadriel invited Sam and Frodo to look into the water of her Mirror. Sam saw troubling images of the Shire, and Frodo later offered Galadriel the One Ring.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 47,
+    "characterIds": [
+      14,
+      15,
+      26
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 7: The Mirror of Galadriel",
+      "url": "https://tolkiengateway.net/wiki/The_Mirror_of_Galadriel"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 45,
+    "name": "Frodo and Sam capture Gollum",
+    "description": "Gollum followed the two hobbits into the Emyn Muil. They captured him, and Frodo accepted his promise to guide them to Mordor.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 31,
+    "characterIds": [
+      14,
+      15,
+      16
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 1: The Taming of Sméagol",
+      "url": "https://tolkiengateway.net/wiki/The_Taming_of_Sm%C3%A9agol"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "eventId": 46,
+    "name": "Pippin looks into the palantír",
+    "description": "While the company camped by Dol Baran, Pippin took the stone from Gandalf and looked into it. After questioning Pippin, Gandalf rode towards Minas Tirith with him on Shadowfax.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 52,
+    "characterIds": [
+      19,
+      24,
+      69
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 11: The Palantír",
+      "url": "https://tolkiengateway.net/wiki/The_Palant%C3%ADr"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 47,
+    "name": "The beacons of Gondor are lit",
+    "description": "As Gandalf and Pippin rode towards Minas Tirith, they saw the fires of the beacon hills. The signals carried news of war westward.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 48,
+    "characterIds": [
+      19,
+      24,
+      69
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Amon_D%C3%AEn"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 48,
+    "name": "Parley at the Black Gate",
+    "description": "The Mouth of Sauron showed the Captains of the West belongings taken from Frodo. Gandalf rejected the terms that the emissary offered.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 19,
+    "characterIds": [
+      19,
+      20,
+      24,
+      53,
+      71
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 10: The Black Gate Opens",
+      "url": "https://tolkiengateway.net/wiki/Mouth_of_Sauron"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 49,
+    "name": "Aragorn tends the wounded in the Houses of Healing",
+    "description": "After the battle, Aragorn used athelas to tend Faramir, Éowyn, and Merry. Ioreth recalled the tradition that the king's hands could heal.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 49,
+    "characterIds": [
+      18,
+      20,
+      24,
+      28,
+      33,
+      70
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 8: The Houses of Healing",
+      "url": "https://tolkiengateway.net/wiki/The_Houses_of_Healing"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 50,
+    "name": "Battle of Bywater",
+    "description": "Merry and Pippin helped lead the hobbits against Saruman's men at Bywater. The victory ended organised resistance by the ruffians in the Shire.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 50,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      88
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 8: The Scouring of the Shire",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Bywater"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 51,
+    "name": "First Battle of the Fords of Isen",
+    "description": "Saruman's forces attacked the defenders at the crossings of the Isen. Théodred was killed defending the fords, and the attackers withdrew after his death.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 51,
+    "characterIds": [
+      44,
+      84,
+      85
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/First_Battle_of_the_Fords_of_Isen"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 52,
+    "name": "Gandalf reveals the history of the One Ring",
+    "description": "At Bag End, Gandalf used the fire to reveal writing on Frodo's ring. He explained that it was Sauron's One Ring and that the Shire would no longer be safe if it remained there.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 41,
+    "characterIds": [
+      14,
+      15,
+      24
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/The_Shadow_of_the_Past"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 53,
+    "name": "Tom Bombadil rescues the hobbits from the barrow",
+    "description": "A Barrow-wight captured the four hobbits. Frodo called for Tom Bombadil, who rescued them and brought the barrow's treasure out into the sunlight.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 53,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      41,
+      74
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 8: Fog on the Barrow-downs",
+      "url": "https://tolkiengateway.net/wiki/Fog_on_the_Barrow-downs"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 54,
+    "name": "Frodo wakes in Rivendell",
+    "description": "Frodo awoke in Elrond's house after days of illness. Gandalf explained that Elrond had removed a fragment of the Morgul-knife from Frodo's wound.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 10,
+    "characterIds": [
+      14,
+      24,
+      25
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 1: Many Meetings",
+      "url": "https://tolkiengateway.net/wiki/Many_Meetings"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 55,
+    "name": "The Fellowship turns back from the Redhorn Pass",
+    "description": "The Fellowship tried to cross the Misty Mountains by the pass beneath Caradhras. Deep snow blocked the route and forced the company to retreat.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 54,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      72
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 3: The Ring Goes South",
+      "url": "https://tolkiengateway.net/wiki/Redhorn_Pass"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 56,
+    "name": "The Fellowship passes the Argonath",
+    "description": "The company rowed between the statues of Isildur and Anárion and entered Nen Hithoel. Aragorn recognised the monuments to the founders of Gondor.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 55,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 9: The Great River",
+      "url": "https://tolkiengateway.net/wiki/Argonath"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 57,
+    "name": "Death of Boromir at Parth Galen",
+    "description": "Aragorn found Boromir mortally wounded after he defended Merry and Pippin. Aragorn, Legolas, and Gimli laid him in a boat and sent it down the Anduin towards Rauros.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 65,
+    "characterIds": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 1: The Departure of Boromir",
+      "url": "https://tolkiengateway.net/wiki/The_Departure_of_Boromir"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 58,
+    "name": "The Grey Company joins Aragorn",
+    "description": "Near Dol Baran, Aragorn met Halbarad, the Rangers, and the sons of Elrond. They rode with him towards Dunharrow.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 52,
+    "characterIds": [
+      20,
+      79,
+      80,
+      81
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 2: The Passing of the Grey Company",
+      "url": "https://tolkiengateway.net/wiki/Grey_Company"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 59,
+    "name": "Ghân-buri-Ghân guides the Rohirrim",
+    "description": "Théoden accepted the help of the Drúedain, who led his riders through the Stonewain Valley and past the enemy troops blocking the main road to Minas Tirith.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 59,
+    "characterIds": [
+      27,
+      82
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 5: The Ride of the Rohirrim",
+      "url": "https://tolkiengateway.net/wiki/Stonewain_Valley"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 60,
+    "name": "Capture of the Corsair fleet at Pelargir",
+    "description": "The Dead drove the Corsairs from their ships. Aragorn released them from their oath and used the fleet to carry reinforcements up the Anduin.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 58,
+    "characterIds": [
+      20,
+      22,
+      23,
+      51,
+      79,
+      80,
+      81
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 9: The Last Debate",
+      "url": "https://tolkiengateway.net/wiki/Pelargir"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 61,
+    "name": "Rescue of Frodo and Sam from Mount Doom",
+    "description": "After the Ring was destroyed, Gandalf and the Great Eagles flew to Mount Doom and carried Frodo and Sam out of the ruin.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 9,
+    "characterIds": [
+      14,
+      15,
+      24,
+      50
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 4: The Field of Cormallen",
+      "url": "https://tolkiengateway.net/wiki/The_Field_of_Cormallen"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 62,
+    "name": "Frodo and Sam are honoured at Cormallen",
+    "description": "After recovering in Ithilien, Frodo and Sam met the surviving Fellowship at Cormallen. Aragorn and his assembled army honoured the two hobbits.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 61,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 4: The Field of Cormallen",
+      "url": "https://tolkiengateway.net/wiki/Field_of_Cormallen"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 63,
+    "name": "Battle of Dale",
+    "description": "Easterlings drove the defenders towards Erebor. Brand and Dáin fell before its gates, and the survivors sheltered in the Lonely Mountain until they could lift the siege.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 62,
+    "characterIds": [
+      86,
+      87
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Dale"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 64,
+    "name": "The White Council attacks Dol Guldur",
+    "description": "The White Council moved against Dol Guldur while Thorin's company was on its quest. Sauron had anticipated the attack and withdrew.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 63,
+    "characterIds": [
+      17,
+      24,
+      25,
+      26,
+      30
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Attack_on_Dol_Guldur"
+    },
+    "filmIds": [
+      6
+    ]
+  },
+  {
+    "eventId": 65,
+    "name": "Fall of Dol Guldur",
+    "description": "After Sauron's defeat, Celeborn crossed the Anduin with a force from Lothlórien. Galadriel tore down the fortress's walls after it was taken.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 63,
+    "characterIds": [
+      26,
+      67
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Fall_of_Dol_Guldur"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 66,
+    "name": "Second Battle of the Fords of Isen",
+    "description": "Saruman sent forces down both sides of the Isen. Grimbold and Elfhelm's defenders were scattered, and the attacking forces moved towards Helm's Deep.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 51,
+    "characterIds": [
+      84,
+      85
+    ],
+    "source": {
+      "bookId": 7,
+      "section": "Part Three: The Battles of the Fords of Isen",
+      "url": "https://tolkiengateway.net/wiki/Second_Battle_of_the_Fords_of_Isen"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 67,
+    "name": "Aragorn's fleet reaches the Harlond",
+    "description": "The black ships reached the landing below Minas Tirith. Aragorn's banner revealed that Gondor's allies had captured them, and reinforcements came ashore to join the battle.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 60,
+    "characterIds": [
+      20,
+      22,
+      23,
+      79,
+      80,
+      81
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 6: The Battle of the Pelennor Fields",
+      "url": "https://tolkiengateway.net/wiki/Harlond_(Gondor)"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 68,
+    "name": "Beren first sees Lúthien in Doriath",
+    "description": "Beren entered Doriath and saw Lúthien dancing among the trees of Neldoreth.",
+    "age": "First Age",
+    "startYear": 464,
+    "placeId": 66,
+    "characterIds": [
+      90,
+      91
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Quest_for_the_Silmaril"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 69,
+    "name": "Thingol demands a Silmaril",
+    "description": "Beren asked to marry Lúthien. Thingol set a Silmaril taken from Morgoth's crown as the price of his consent, despite Melian's warning.",
+    "age": "First Age",
+    "startYear": 465,
+    "placeId": 67,
+    "characterIds": [
+      90,
+      91,
+      92,
+      93
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Quest_for_the_Silmaril"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 70,
+    "name": "Finrod confronts Sauron",
+    "description": "Sauron overcame Finrod in a contest of songs and imprisoned his party. Finrod died while saving Beren from a werewolf in the dungeon.",
+    "age": "First Age",
+    "startYear": 465,
+    "placeId": 69,
+    "characterIds": [
+      17,
+      90,
+      95
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/First_Age_465"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 71,
+    "name": "Beren and Lúthien take a Silmaril",
+    "description": "Lúthien put Morgoth's court to sleep, allowing Beren to cut a jewel from his crown. At the gates, Carcharoth bit off Beren's hand and swallowed the Silmaril.",
+    "age": "First Age",
+    "startYear": 466,
+    "placeId": 70,
+    "characterIds": [
+      90,
+      91,
+      94,
+      97
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/Quest_for_the_Silmaril"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 72,
+    "name": "Hunt for Carcharoth",
+    "description": "Thingol went out with Beren, Huan, and other hunters to stop Carcharoth. Huan killed the wolf and died of his wounds, and Beren was mortally wounded before the Silmaril was recovered.",
+    "age": "First Age",
+    "startYear": 466,
+    "placeId": 66,
+    "characterIds": [
+      90,
+      92,
+      96,
+      97
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 19: Of Beren and Lúthien",
+      "url": "https://tolkiengateway.net/wiki/First_Age_466"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 73,
+    "name": "Eärendil and Elwing reach Aman",
+    "description": "With the Silmaril guiding their voyage, Eärendil and Elwing reached Aman. Eärendil appealed to the Valar for help against Morgoth.",
+    "age": "First Age",
+    "startYear": 542,
+    "placeId": 72,
+    "characterIds": [
+      100,
+      101
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Chapter 24: Of the Voyage of Eärendil and the War of Wrath",
+      "url": "https://tolkiengateway.net/wiki/First_Age_542"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 74,
+    "name": "Founding of Númenor",
+    "description": "The Edain reached the island granted to them after the defeat of Morgoth. Elros became the first king of Númenor.",
+    "age": "Second Age",
+    "startYear": 32,
+    "placeId": 5,
+    "characterIds": [
+      110
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Elros"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 75,
+    "name": "Isildur saves a fruit of Nimloth",
+    "description": "Isildur entered the royal court in disguise and took a fruit from the White Tree before it was destroyed. He was wounded escaping, and the fruit yielded a seedling.",
+    "age": "Second Age",
+    "placeId": 73,
+    "characterIds": [
+      8
+    ],
+    "source": {
+      "bookId": 1,
+      "section": "Akallabêth",
+      "url": "https://tolkiengateway.net/wiki/Nimloth_(tree)"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 76,
+    "name": "Elendil founds Arnor",
+    "description": "After escaping the Downfall of Númenor, Elendil founded the northern realm of Arnor and established his seat at Annúminas.",
+    "age": "Second Age",
+    "startYear": 3320,
+    "placeId": 75,
+    "characterIds": [
+      7
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Ann%C3%BAminas"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 77,
+    "name": "Forging of the One Ring",
+    "description": "Around the year 1600 of the Second Age, Sauron forged the One Ring in Mount Doom to rule the other Rings of Power.",
+    "age": "Second Age",
+    "placeId": 9,
+    "characterIds": [
+      17
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Cracks_of_Doom"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 78,
+    "name": "Forging of the Three Rings",
+    "description": "Around the year 1590 of the Second Age, Celebrimbor completed the Three Elven Rings in Eregion.",
+    "age": "Second Age",
+    "placeId": 76,
+    "characterIds": [
+      111
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Second Age",
+      "url": "https://tolkiengateway.net/wiki/Eregion"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 79,
+    "name": "Capture at Goblin-town",
+    "description": "Goblins captured Thorin's company in the Misty Mountains and brought them before the Great Goblin. Gandalf killed him and helped the prisoners flee.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 77,
+    "characterIds": [
+      10,
+      11,
+      24,
+      105,
+      106,
+      107
+    ],
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 4: Over Hill and Under Hill",
+      "url": "https://tolkiengateway.net/wiki/Goblin-town"
+    },
+    "filmIds": [
+      4,
+      7
+    ]
+  },
+  {
+    "eventId": 80,
+    "name": "Bilbo finds the One Ring",
+    "description": "Separated from the Dwarves, Bilbo picked up a ring in a dark tunnel. He later met Gollum by an underground lake and used the Ring to escape after their riddle contest.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 78,
+    "characterIds": [
+      10,
+      16
+    ],
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 5: Riddles in the Dark",
+      "url": "https://tolkiengateway.net/wiki/Riddles_in_the_Dark"
+    },
+    "filmIds": [
+      4,
+      7
+    ]
+  },
+  {
+    "eventId": 81,
+    "name": "Beorn shelters Thorin's company",
+    "description": "Gandalf brought the company to Beorn's home after its escape from the Goblins. Beorn offered shelter and provided ponies and supplies for the road to Mirkwood.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 79,
+    "characterIds": [
+      10,
+      11,
+      24,
+      102
+    ],
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 7: Queer Lodgings",
+      "url": "https://tolkiengateway.net/wiki/Queer_Lodgings"
+    },
+    "filmIds": [
+      5
+    ]
+  },
+  {
+    "eventId": 82,
+    "name": "Thorin's company is imprisoned by the Elvenking",
+    "description": "The Wood-elves captured Thorin and later brought the other Dwarves to the Elvenking's halls. Bilbo entered unseen with the help of the Ring.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 81,
+    "characterIds": [
+      10,
+      11,
+      105,
+      106,
+      112
+    ],
+    "source": {
+      "bookId": 3,
+      "section": "Chapters 8–9: Flies and Spiders; Barrels Out of Bond",
+      "url": "https://tolkiengateway.net/wiki/Barrels_Out_of_Bond"
+    },
+    "filmIds": [
+      5,
+      7
+    ]
+  },
+  {
+    "eventId": 83,
+    "name": "Escape in barrels",
+    "description": "Bilbo freed the Dwarves and hid them in empty barrels bound for the Long Lake. He clung to one of the barrels as they floated down the Forest River.",
+    "age": "Third Age",
+    "startYear": 2941,
+    "placeId": 82,
+    "characterIds": [
+      10,
+      11,
+      105,
+      106
+    ],
+    "source": {
+      "bookId": 3,
+      "section": "Chapter 9: Barrels Out of Bond",
+      "url": "https://tolkiengateway.net/wiki/Barrels_Out_of_Bond"
+    },
+    "filmIds": [
+      5,
+      7
+    ]
+  },
+  {
+    "eventId": 84,
+    "name": "Battle of Azanulbizar",
+    "description": "The Dwarves faced the Orcs outside Moria in the last battle of their war. Thorin earned the name Oakenshield, and Dáin killed Azog.",
+    "age": "Third Age",
+    "startYear": 2799,
+    "placeId": 83,
+    "characterIds": [
+      11,
+      86,
+      103
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix A: Durin's Folk",
+      "url": "https://tolkiengateway.net/wiki/Battle_of_Azanulbizar"
+    },
+    "filmIds": [
+      4
+    ]
+  },
+  {
+    "eventId": 85,
+    "name": "Battle under the Trees",
+    "description": "On 15 March, Thranduil and the Wood-elves repelled an attack from Dol Guldur. Fire damaged parts of Mirkwood during the fighting.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 80,
+    "characterIds": [
+      112
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Appendix B: The Third Age",
+      "url": "https://tolkiengateway.net/wiki/Battle_under_the_trees"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 86,
+    "name": "Frodo meets Gildor in the Woody End",
+    "description": "A Black Rider withdrew when Elves approached in the woods. Gildor offered Frodo, Sam, and Pippin a place to spend the night.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 86,
+    "characterIds": [
+      14,
+      15,
+      19,
+      115
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 3: Three is Company",
+      "url": "https://tolkiengateway.net/wiki/Three_is_Company"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 87,
+    "name": "Farmer Maggot helps the hobbits reach the ferry",
+    "description": "Farmer Maggot told Frodo and his companions about the stranger who had been asking for Baggins. After supper, he took them toward the ferry in his wagon.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 87,
+    "characterIds": [
+      14,
+      15,
+      19,
+      60,
+      116
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 4: A Short Cut to Mushrooms",
+      "url": "https://tolkiengateway.net/wiki/A_Short_Cut_to_Mushrooms"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 88,
+    "name": "The conspiracy is revealed at Crickhollow",
+    "description": "Merry told Frodo that his friends knew about the Ring and had prepared to go with him. Fredegar agreed to remain at Crickhollow to keep up the appearance that Frodo still lived there.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 44,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      61
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 5: A Conspiracy Unmasked",
+      "url": "https://tolkiengateway.net/wiki/A_Conspiracy_Unmasked"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 89,
+    "name": "The hobbits reach the West-gate of Bree",
+    "description": "Harry Goatleaf stopped the four hobbits at the gate after dark. Merry identified himself as a Brandybuck, and Harry let them into Bree.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 89,
+    "characterIds": [
+      14,
+      15,
+      18,
+      19,
+      118
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 9: At the Sign of the Prancing Pony",
+      "url": "https://tolkiengateway.net/wiki/West-gate_of_Bree"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 90,
+    "name": "Butterbur delivers Gandalf's letter to Frodo",
+    "description": "Barliman Butterbur handed Frodo a letter Gandalf had left with him months earlier. The letter urged Frodo to leave the Shire and vouched for Strider.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 25,
+    "characterIds": [
+      14,
+      20,
+      39
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 10: Strider",
+      "url": "https://tolkiengateway.net/wiki/Strider_(chapter)"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 91,
+    "name": "Bilbo gives Frodo Sting and the mithril coat",
+    "description": "Before the Fellowship left Rivendell, Bilbo gave Frodo his sword Sting and the Dwarf-made coat that had protected him on the quest for Erebor.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 10,
+    "characterIds": [
+      10,
+      14
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 3: The Ring Goes South",
+      "url": "https://tolkiengateway.net/wiki/Bilbo%27s_Gifts"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 92,
+    "name": "The Fellowship crosses the Silverlode",
+    "description": "Haldir led the Fellowship across the Silverlode on a rope bridge. Gimli's objections to being blindfolded were resolved when the company agreed to travel blindfolded together.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 91,
+    "characterIds": [
+      14,
+      20,
+      22,
+      23,
+      68
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Lothl%C3%B3rien_(chapter)"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 93,
+    "name": "The Fellowship reaches Cerin Amroth",
+    "description": "The Fellowship reached the hill in the heart of Lórien after the Elves lifted the requirement for blindfolds. Haldir showed Frodo the surrounding land from a platform in a tree.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 90,
+    "characterIds": [
+      14,
+      15,
+      20,
+      68
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Cerin_Amroth"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 94,
+    "name": "Farewell to Lórien",
+    "description": "Galadriel gave gifts to members of the Fellowship at the farewell by the meeting of the rivers. The company then set out down the Anduin in boats.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 92,
+    "characterIds": [
+      14,
+      15,
+      20,
+      22,
+      23,
+      26,
+      67
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 8: Farewell to Lórien",
+      "url": "https://tolkiengateway.net/wiki/Farewell_to_L%C3%B3rien"
+    },
+    "filmIds": [
+      1
+    ]
+  },
+  {
+    "eventId": 95,
+    "name": "Treebeard shelters Merry and Pippin at Wellinghall",
+    "description": "Treebeard took the two hobbits to his home in Fangorn. He gave them an Ent-draught and listened to their account of Saruman and the Orcs.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 93,
+    "characterIds": [
+      18,
+      19,
+      32
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 4: Treebeard",
+      "url": "https://tolkiengateway.net/wiki/Wellinghall"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 96,
+    "name": "Entmoot at Derndingle",
+    "description": "Treebeard called the Ents together to decide how to answer Saruman's destruction of the forest. The Ents resolved to march on Isengard.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 94,
+    "characterIds": [
+      18,
+      19,
+      32,
+      78
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 4: Treebeard",
+      "url": "https://tolkiengateway.net/wiki/Entmoot"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "eventId": 97,
+    "name": "Gandalf confronts Wormtongue at Meduseld",
+    "description": "Gandalf challenged Gríma's counsel and led Théoden out into the daylight. The king took up his sword and resolved to lead his people against Saruman.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 105,
+    "characterIds": [
+      20,
+      22,
+      23,
+      24,
+      27,
+      28,
+      31,
+      45
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 6: The King of the Golden Hall",
+      "url": "https://tolkiengateway.net/wiki/The_King_of_the_Golden_Hall"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "eventId": 98,
+    "name": "Breach of the Deeping Wall",
+    "description": "Saruman's forces used blasting fire at the culvert where the Deeping-stream passed under the wall. The breach split the defenders between the Hornburg and the caves.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 97,
+    "characterIds": [
+      20,
+      22,
+      23
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 7: Helm's Deep",
+      "url": "https://tolkiengateway.net/wiki/Helm%27s_Deep_(chapter)"
+    },
+    "filmIds": [
+      2
+    ]
+  },
+  {
+    "eventId": 99,
+    "name": "The voice of Saruman at Orthanc",
+    "description": "Saruman tried to persuade Théoden and the others to accept his terms. When he refused to come down, Gandalf broke his staff and left him confined in Orthanc.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 29,
+    "characterIds": [
+      18,
+      19,
+      20,
+      24,
+      27,
+      30,
+      31
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book III, Chapter 10: The Voice of Saruman",
+      "url": "https://tolkiengateway.net/wiki/The_Voice_of_Saruman"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 100,
+    "name": "Pippin meets Bergil at the city gate",
+    "description": "Pippin met Beregond's son Bergil in the lowest circle of Minas Tirith. The two went to the gate to watch the troops from the southern fiefs arrive.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 16,
+    "characterIds": [
+      19,
+      131
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Minas_Tirith_(chapter)"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 101,
+    "name": "Reinforcements arrive from the fiefs of Gondor",
+    "description": "Pippin and Bergil watched companies under Imrahil and the captains of the outlying fiefs enter Minas Tirith as it prepared for the siege.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 16,
+    "characterIds": [
+      19,
+      53,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      131,
+      135
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Captains_of_the_Outlands"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 102,
+    "name": "The Rammas Echor is breached",
+    "description": "After Gondor's defenders withdrew from Osgiliath, their enemies broke through the outer wall and pursued Faramir's forces across the Pelennor.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 102,
+    "characterIds": [
+      33,
+      35
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 4: The Siege of Gondor",
+      "url": "https://tolkiengateway.net/wiki/Faramir%27s_defence_of_Osgiliath"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 103,
+    "name": "Funeral of Théoden",
+    "description": "Théoden was buried in a mound at Edoras after his body was brought back from Gondor. The Riders sang Gléowine's lament as they circled the mound.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 2,
+    "characterIds": [
+      20,
+      27,
+      28,
+      29,
+      122
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 6: Many Partings",
+      "url": "https://tolkiengateway.net/wiki/Many_Partings"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 104,
+    "name": "Frodo sees the fallen king's crown",
+    "description": "At the crossroads in Ithilien, a shaft of sunlight revealed the head of the defaced statue, crowned with flowers.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 106,
+    "characterIds": [
+      14,
+      15,
+      16
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 7: Journey to the Cross-roads",
+      "url": "https://tolkiengateway.net/wiki/Journey_to_the_Cross-Roads"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 105,
+    "name": "Gollum leads Frodo and Sam up the stairs",
+    "description": "The three travellers left the Morgul-road and climbed two sets of steps cut into the rock toward the pass of Cirith Ungol.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 107,
+    "characterIds": [
+      14,
+      15,
+      16
+    ],
+    "source": {
+      "bookId": 5,
+      "section": "Book IV, Chapter 8: The Stairs of Cirith Ungol",
+      "url": "https://tolkiengateway.net/wiki/The_Stairs_of_Cirith_Ungol"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 106,
+    "name": "Frodo and Sam reach the Morgai",
+    "description": "After leaving the tower, Frodo and Sam travelled along the ridge inside Mordor. From the Morgai they saw Sauron's forces on the plain between them and Mount Doom.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 108,
+    "characterIds": [
+      14,
+      15
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 2: The Land of Shadow",
+      "url": "https://tolkiengateway.net/wiki/The_Land_of_Shadow"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 107,
+    "name": "Fall of Barad-dûr",
+    "description": "The foundations of Sauron's tower gave way after the One Ring was destroyed. The fortress collapsed, and Sauron lost his power to take shape again.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 39,
+    "characterIds": [
+      17
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 3: Mount Doom",
+      "url": "https://tolkiengateway.net/wiki/Fall_of_Barad-dur"
+    },
+    "filmIds": [
+      3
+    ]
+  },
+  {
+    "eventId": 108,
+    "name": "Aragorn finds a sapling of the White Tree",
+    "description": "Gandalf led Aragorn to a high place on Mindolluin. Aragorn found a living sapling and planted it where the dead tree had stood in the Citadel.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 109,
+    "characterIds": [
+      20,
+      24
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 5: The Steward and the King",
+      "url": "https://tolkiengateway.net/wiki/The_Steward_and_the_King"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 109,
+    "name": "Wedding of Aragorn and Arwen",
+    "description": "Elrond brought Arwen to Minas Tirith with a company that included Galadriel and Celeborn. Aragorn and Arwen were married there on Mid-year's Day.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 16,
+    "characterIds": [
+      20,
+      25,
+      26,
+      37,
+      67
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book VI, Chapter 5: The Steward and the King",
+      "url": "https://tolkiengateway.net/wiki/The_Steward_and_the_King"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 110,
+    "name": "The Fellowship meets the guards of Lórien",
+    "description": "Near the Nimrodel, Haldir and his brothers made contact with the Fellowship. They found places for the company to sleep on platforms in the trees.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 110,
+    "characterIds": [
+      14,
+      20,
+      22,
+      23,
+      68,
+      120,
+      121
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book II, Chapter 6: Lothlórien",
+      "url": "https://tolkiengateway.net/wiki/Nimrodel_(river)"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 111,
+    "name": "Sam and Ted Sandyman discuss rumours in Bywater",
+    "description": "Sam told the other hobbits at the Green Dragon about his cousin's sighting of a walking tree. Ted Sandyman dismissed the tale.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 85,
+    "characterIds": [
+      15,
+      114
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 2: The Shadow of the Past",
+      "url": "https://tolkiengateway.net/wiki/Green_Dragon"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 112,
+    "name": "A Black Rider questions the Gaffer",
+    "description": "As Frodo prepared to leave Hobbiton, a stranger asked for Baggins at Bagshot Row. The Gaffer said Frodo had moved to Buckland.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 84,
+    "characterIds": [
+      14,
+      113
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 3: Three is Company",
+      "url": "https://tolkiengateway.net/wiki/Three_is_Company"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 113,
+    "name": "A pony for the journey from Bree",
+    "description": "After the hobbits' ponies disappeared, Bob found that Bill Ferny had the only pony for sale. Butterbur paid for the animal, which Sam took with the company.",
+    "age": "Third Age",
+    "startYear": 3018,
+    "placeId": 25,
+    "characterIds": [
+      14,
+      15,
+      20,
+      39,
+      72,
+      73,
+      137
+    ],
+    "source": {
+      "bookId": 4,
+      "section": "Book I, Chapter 11: A Knife in the Dark",
+      "url": "https://tolkiengateway.net/wiki/A_Knife_in_the_Dark"
+    },
+    "filmIds": []
+  },
+  {
+    "eventId": 114,
+    "name": "Ingold admits Gandalf and Pippin to the Pelennor",
+    "description": "Ingold and his men were repairing the outer wall when Gandalf and Pippin approached. Ingold gave them leave to pass through the northern gate toward Minas Tirith.",
+    "age": "Third Age",
+    "startYear": 3019,
+    "placeId": 102,
+    "characterIds": [
+      19,
+      24,
+      130
+    ],
+    "source": {
+      "bookId": 6,
+      "section": "Book V, Chapter 1: Minas Tirith",
+      "url": "https://tolkiengateway.net/wiki/Ingold"
     },
     "filmIds": []
   }

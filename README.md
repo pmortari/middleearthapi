@@ -34,6 +34,18 @@ For *The Lord of the Rings*, explore the nine members of the Fellowship through 
 
 Further episodes include the meeting with Strider in Bree (`/Event/20`), the passage through the Dead Marshes (`/Event/26`), and the siege of Minas Tirith (`/Event/30`). Event descriptions and participants follow the cited text. At the Ford of Bruinen (`/Event/22`), that means Glorfindel, while the linked film gives Arwen the role. Tom Bombadil's rescue in the Old Forest (`/Event/19`) and the Scouring of the Shire (`/Event/34`) have literary citations and empty `filmIds` arrays.
 
+The catalogue follows the One Ring from the Last Alliance (`/Event/36`) through Isildur's death (`/Event/37`) and Déagol's discovery (`/Event/38`). The approximate year of Déagol's discovery appears in the description. The books place Pippin's encounter with the palantír at Dol Baran (`/Event/46`), while the film sets it at Edoras. The parley at the Black Gate (`/Event/48`) and the Houses of Healing (`/Event/49`) link to scenes in the extended edition of *The Return of the King*.
+
+The departure of Boromir (`/Event/57`) cites *The Two Towers* and links to the film *The Fellowship of the Ring*. Other records follow the campaign from Pelargir (`/Event/60`) to the Harlond (`/Event/67`), and the northern fighting at Dale (`/Event/63`). Dol Guldur has separate events for the White Council's attack in 2941 (`/Event/64`) and the fall of the fortress in 3019 (`/Event/65`). Only the earlier attack links to *The Hobbit: The Battle of the Five Armies*.
+
+Explore the First Age through Beren and Lúthien's quest (`/Event/68`–`/Event/72`) and Eärendil and Elwing's voyage (`/Event/73`). Second Age records cover the founding of Númenor (`/Event/74`) and the forging of the One and the Three (`/Event/77` and `/Event/78`). Appendix B gives approximate years for the two forging events, so the descriptions carry the dates.
+
+Episodes from *The Hobbit* include Bilbo's discovery of the Ring (`/Event/80`), the stay with Beorn (`/Event/81`), and the escape in barrels (`/Event/83`). The Battle of Azanulbizar (`/Event/84`) follows Appendix A, where Dáin kills Azog. In the linked film *An Unexpected Journey*, Thorin wounds Azog and he survives.
+
+Follow the hobbits from Gildor's camp in the Woody End (`/Event/86`) to Bree (`/Event/89`) and the Fellowship's departure from Lórien (`/Event/94`). The Entmoot (`/Event/96`) follows the decision in *The Two Towers*. In the film, the Ents initially refuse to march. The parley at Orthanc (`/Event/99`) cites *The Two Towers* and links to the extended edition of *The Return of the King*.
+
+The defence of Gondor includes the companies arriving from its southern fiefs (`/Event/101`) and the breach of the Rammas Echor (`/Event/102`). Later events record Théoden's burial (`/Event/103`), Aragorn's discovery of the White Tree sapling (`/Event/108`), and his wedding to Arwen (`/Event/109`).
+
 ## How to use
 
 ```sh
